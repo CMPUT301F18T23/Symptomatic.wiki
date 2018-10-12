@@ -1,1 +1,1 @@
-Welcome to the Symptomatic wiki!
+Welcome to the Symptomatic Wiki!
