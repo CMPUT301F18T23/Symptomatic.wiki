@@ -3,6 +3,19 @@
 
 Backlog:
 * RecordProblem
+* EditProblem
+* DeleteProblem
+* PatientAddsRecord 
+* ViewRecordsOfProblems 
+* CareProviderAddsComment
+* MakePhotoConsistent 
+* ViewPatients 
+* AddPatient 
+* CreateAccount 
+* EditContactInfo
+* ViewProfile
+* ViewMap
+* View Geolocation 
 
 
 
