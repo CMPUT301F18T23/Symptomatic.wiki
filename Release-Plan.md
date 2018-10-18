@@ -3,6 +3,7 @@
 
 Backlog: (use cases)
 * RecordProblem
+* ViewProblemList
 * EditProblem
 * DeleteProblem
 * PatientAddsRecord 
@@ -22,6 +23,9 @@ Backlog: (use cases)
 *******
 Release 1 (project part 4) (20/11/18):
 
--[] CreateAccount
+- [X] CreateAccount
+- [ ] RecordProblem
+- [ ] ViewProblemList 
+
 *******
 Release 2 (project part 5) (3/12/18):
