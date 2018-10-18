@@ -23,7 +23,7 @@ Backlog: (use cases)
 *******
 Release 1 (project part 4) (20/11/18):
 
-- [X] CreateAccount
+- [] CreateAccount
 - [ ] RecordProblem
 - [ ] ViewProblemList 
 
