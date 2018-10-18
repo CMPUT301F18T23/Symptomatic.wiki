@@ -20,7 +20,7 @@ Backlog:
 * SearchByGeo-location
 * SearchByBody-location
 
-(I need to order these by importance)
+
 
 
 ***
