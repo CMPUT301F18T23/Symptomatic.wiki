@@ -5,9 +5,9 @@ Backlog:
 
 
 
-Release 1:
+Release 1 (project part 4) (20/11/18):
 
 
 
 
-Release 2:
+Release 2 (project part 5) (3/12/18):
