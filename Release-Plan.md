@@ -26,6 +26,8 @@ Release 1 (project part 4) (20/11/18):
 - [ ] CreateAccount
 - [ ] RecordProblem
 - [ ] ViewProblemList 
+- [ ] PatientAddsRecord 
+- [ ] ViewRecordsOfProblems 
 
 *******
 Release 2 (project part 5) (3/12/18):
