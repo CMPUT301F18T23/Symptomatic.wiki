@@ -44,5 +44,8 @@ Release 1 (project part 4) (20/11/18):
 *******
 Release 2 (project part 5) (3/12/18):
 - [ ] SearchByKeyword
-- [ ] SearchByGeo-location
-- [ ] SearchByBody-location
+  - [ ] US 04.01.01
+- [ ] SearchByGeoLocation
+  - [ ] US 04.02.01
+- [ ] SearchByBodyLocation
+  - [ ] US 04.02.01
