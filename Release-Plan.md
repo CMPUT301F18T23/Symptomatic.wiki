@@ -29,5 +29,9 @@ Release 1 (project part 4) (20/11/18):
 - [ ] PatientAddsRecord 
 - [ ] ViewRecordsOfProblems 
 
+
 *******
 Release 2 (project part 5) (3/12/18):
+- [ ] SearchByKeyword
+- [ ] SearchByGeo-location
+- [ ] SearchByBody-location
