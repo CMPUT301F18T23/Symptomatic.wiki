@@ -2,7 +2,7 @@
 _Use Cases and the User Stories that they cover_
 
 *******
-Release 1 (project part 4) (20/11/18):
+**Release 1 (project part 4) (20/11/18):**
 
 - [ ] CreateAccount
   - [ ] US 03.01.01
@@ -23,7 +23,7 @@ Release 1 (project part 4) (20/11/18):
 
 
 *******
-Release 2 (project part 5) (3/12/18):
+**Release 2 (project part 5) (3/12/18):**
 - [ ] SearchByKeyword
   - [ ] US 04.01.01
 - [ ] SearchByGeoLocation
