@@ -8,6 +8,7 @@ Notes:
 * Project part 5 contains additional objectives, such as _preparing a product promotional video._
   - We must keep this in mind when planning out our time management. 
 * We must prioritize time for testing prior to releases. Testing should be done early to ensure that we finish on schedule. 
+* Aside from user cases and user stories, we must set time aside for app functionality, such as saving user data, to ensure the system runs as intended. 
 * ** The release plan is subject to change based on user requirements and task complexity. 
 
 
