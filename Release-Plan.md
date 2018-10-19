@@ -6,7 +6,7 @@ Notes:
 * A possible strategy is to implement riskier tasks earlier, such as adding geo locations, and mapping photos to body locations. 
   - These riskier tasks can be implemented as soon as we implement a problem list that we can add records to. Thus, we should get these simple tasks out of the way quickly. 
   - More comprehensive/ time consuming tasks can be divided into teams of 2 or 3 members
-  - Internal timelines should be created for each task depending on the numbers of members assigned to that task and the tasks complexity. 
+  - Internal timelines should be created for each task depending on the number of members assigned to that task and the tasks complexity. 
 * Tasks that rely heavily on the completion of other tasks, such as searching for problems or records near a body-location, can be implemented later on (part 5) once we have successfully completed the relied upon task.
 * Project part 5 contains additional objectives, such as _preparing a product promotional video._
   - We must keep this in mind when planning out our time management. 
