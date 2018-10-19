@@ -25,7 +25,7 @@ Release 1 (project part 4) (20/11/18):
 
 - [ ] CreateAccount
   - [ ] US 03.01.01
-  -  [ ]US 03.01.01
+  - [ ] US 03.01.01
   - [ ] US 03.01.03
 - [ ] RecordProblem
   - [ ] US 01.01.01
