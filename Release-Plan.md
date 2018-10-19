@@ -7,6 +7,7 @@ Notes:
 * Tasks that rely heavily on the completion of other tasks, such as searching for problems or records near a body-location, can be implemented later on (part 5) once we have successfully completed the relied upon task.
 * Project part 5 contains additional objectives, such as _preparing a product promotional video._
   - We must keep this in mind when planning out our time management. 
+* We must prioritize time for testing prior to releases. Testing should be done early to ensure that we finish on schedule. 
 
 
 
