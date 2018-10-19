@@ -2,6 +2,7 @@
 
 Notes: 
 * Must have a working prototype with about half of the requirements implemented for part 4. There must be some server connectivity at this point. 
+* In order to release a proper prototype for part 4 we must ensure that we implement the tasks that connect patients with their care providers (such as "add patients")
 * A possible strategy is to implement riskier tasks earlier, such as adding geo locations, and mapping photos to body locations. 
   - These riskier tasks can be implemented as soon as we implement a problem list that we can add records to. Thus, we should get these simple tasks out of the way quickly. 
 * Tasks that rely heavily on the completion of other tasks, such as searching for problems or records near a body-location, can be implemented later on (part 5) once we have successfully completed the relied upon task.
@@ -34,16 +35,24 @@ _Use Cases and the User Stories that they cover:_
 - [ ] PatientAddsRecord 
   - [ ] US 02.02.01
   - [ ] US 02.03.01
+  - [ ] US 02.04.01
   - [ ] US 02.05.01
   - [ ] US 02.06.01
   - [ ] US 02.08.01
   - [ ] US 02.08.01
+  - [ ] US 09.01.01
+  - [ ] US 09.01.02
 - [ ] MakePhotoConsistent
  - [ ] US 02.09.01
 - [ ] ViewRecordsOfProblems 
   - [ ] US 02.01.01
 - [ ] ViewGeolocation
   - [ ] US 10.01.01
+- [ ] ViewPatients
+  - [ ] US 06.01.01
+  - [ ] US 07.01.01
+- [ ] addPatients
+  - [ ] US 07.01.01
 
 
 *******
@@ -56,3 +65,13 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 04.02.01
 - [ ] EditContactInfo
   - [ ] US 03.02.01
+- [ ] EditProblem
+  - [ ] US 01.03.01
+- [ ] DeleteProblem
+  - [ ] US 01.04.01
+- [ ] SlideShowMode
+  - [ ] US 02.10.01
+- [ ] ViewProfile
+  - [ ] US 03.03.01
+- [ ] CareProviderAddsComment
+  - [ ] US 07.01.01
