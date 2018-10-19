@@ -24,6 +24,10 @@ Backlog: (use cases)
 Release 1 (project part 4) (20/11/18):
 
 - [ ] CreateAccount
+* Covers User Stories:
+  - US 03.01.01
+  - US 03.01.01
+  - US 03.01.03
 - [ ] RecordProblem
 - [ ] ViewProblemList 
 - [ ] PatientAddsRecord 
