@@ -1,25 +1,6 @@
 ## Symptomatic Release Plan
 _Use Cases and the User Stories that they cover_
 
-Backlog: (use cases)
-* RecordProblem
-* ViewProblemList
-* EditProblem
-* DeleteProblem
-* PatientAddsRecord 
-* ViewRecordsOfProblems 
-* CareProviderAddsComment
-* MakePhotoConsistent 
-* ViewPatients 
-* AddPatient 
-* CreateAccount 
-* EditContactInfo
-* ViewProfile
-* ViewMap
-* View Geolocation 
-* SearchByKeyword
-* SearchByGeo-location
-* SearchByBody-location
 *******
 Release 1 (project part 4) (20/11/18):
 
