@@ -11,14 +11,13 @@ Notes:
 * ** The release plan is subject to change based on user requirements and task complexity. 
 
 
-
+*******
 
 
 _Use Cases and the User Stories that they cover:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
 
-*******
 **Release 1 (project part 4) (20/11/18):**
 
 - [ ] CreateAccount
