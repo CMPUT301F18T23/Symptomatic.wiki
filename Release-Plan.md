@@ -16,10 +16,17 @@ _Use Cases and the User Stories that they cover_
   - [ ] US 01.02.01 
 - [ ] PatientAddsRecord 
   - [ ] US 02.02.01
+  - [ ] US 02.03.01
   - [ ] US 02.05.01
-  -  [ ] US 02.08.01
+  - [ ] US 02.06.01
+  - [ ] US 02.08.01
+  - [ ] US 02.08.01
+- [ ] MakePhotoConsistent
+ - [ ] US 02.09.01
 - [ ] ViewRecordsOfProblems 
   - [ ] US 02.01.01
+- [ ] ViewGeolocation
+  - [ ] US 10.01.01
 
 
 *******
@@ -30,3 +37,5 @@ _Use Cases and the User Stories that they cover_
   - [ ] US 04.02.01
 - [ ] SearchByBodyLocation
   - [ ] US 04.02.01
+- [ ] EditContactInfo
+  - [ ] US 03.02.01
