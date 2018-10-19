@@ -2,7 +2,7 @@
 
 Notes: 
 * Must have a working prototype with about half of the requirements implemented for part 4. There must be some server connectivity at this point. 
-* In order to release a proper prototype for part 4 we must ensure that we implement the tasks that connect patients with their care providers (such as "add patients")
+* In order to release a proper prototype for part 4 we must ensure that we implement the main tasks that connect patients with their care providers (such as "add patients")
 * A possible strategy is to implement riskier tasks earlier, such as adding geo locations, and mapping photos to body locations. 
   - These riskier tasks can be implemented as soon as we implement a problem list that we can add records to. Thus, we should get these simple tasks out of the way quickly. 
   - More comprehensive/ time consuming tasks can be divided into teams of 2 or 3 members
