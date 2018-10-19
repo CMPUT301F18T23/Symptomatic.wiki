@@ -1,4 +1,13 @@
 ## Symptomatic Release Plan
+
+Note: 
+* We must have a working prototype with about half of the requirements implemented for part 4. There must be some server connectivity at this point. 
+* A possible strategy is to implement riskier tasks earlier, such as adding geo locations, and mapping photos to body locations. 
+  - These riskier tasks can be implemented as soon as we implement a problem list that we can add records to. Thus, we should get these easy tasks out of the way quickly. 
+
+
+
+
 _Use Cases and the User Stories that they cover_
 
 *******
