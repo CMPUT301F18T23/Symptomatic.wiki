@@ -20,7 +20,9 @@
   - [Patient](https://www.merriam-webster.com/dictionary/patient)
 
 
-
+* Problem:
+  - a problem that affects someone's health.
+  - [Health Problem](https://www.collinsdictionary.com/dictionary/english/health-problem)
 
 
 
