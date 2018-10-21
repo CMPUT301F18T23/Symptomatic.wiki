@@ -29,6 +29,7 @@ Deliverables/Goals:
 - Get photo functionality fully incorporated in this release 
   - Making photos consistent 
   - Adding photos to records 
+  - Adding body location to photos 
   - Slideshow mode saved for part 5
 - If all goes well, start implementing geolocation before this release deadline (possibly finish it)
 
@@ -49,8 +50,8 @@ _Use Cases and the User Stories that they cover:_
 - [ ] ViewProblemList
   - [ ] US 01.02.01 
 - [ ] PatientAddsRecord 
+  - [ ] US 01.05.01
   - [ ] US 02.02.01
-  - [ ] US 02.03.01
   - [ ] US 02.04.01
   - [ ] US 02.05.01
   - [ ] US 02.06.01
@@ -60,15 +61,19 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 09.01.02
 - [ ] SaveDate
 - [ ] SyncData
+  - [ ] US 08.01.01
 - [ ] CheckConnectivity
 - [ ] MakePhotoConsistent
  - [ ] US 02.09.01
 - [ ] AddPhotoToRecord
+ - [ ] US 09.03.01
 - [ ] ViewPhotos
+  - [ ] 09.02.01
 - [ ] ViewRecordsOfProblems 
   - [ ] US 02.01.01
 - [ ] ViewGeolocation
   - [ ] US 10.01.01
+  - [ ] US 10.02.01
 - [ ] ViewPatients
   - [ ] US 06.01.01
   - [ ] US 07.01.01
@@ -76,6 +81,10 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 07.01.01
 - [ ] ViewPatientProblems
 - [ ] AddBodyLocationToRecord
+  - [ ] US 11.01.01
+  - [ ] US 11.02.01
+  - [ ] US 11.03.01
+  - [ ] US 11.04.01
 
 
 *******
@@ -85,7 +94,7 @@ _Use Cases and the User Stories that they cover:_
 
 Deliverables/Goals: 
 - Finish any possible underlying issues from project part 4.
-- Finish anything from project part 4 that we did not get to.
+- Finish geolocation functionality if not yet complete. 
 - Finish  Search functions. 
 - Finish small tasks that were not key to project part 4 functionality
   - Such as editing/deleting problems
@@ -116,3 +125,4 @@ _Use Cases and the User Stories that they cover:_
 - [ ] CareProviderAddsComment
   - [ ] US 07.01.01
 - [ ] ViewMap
+  - [ ] US 10.03.01
