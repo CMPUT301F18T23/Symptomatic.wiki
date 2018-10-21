@@ -1,8 +1,8 @@
 ## Symptomatic Release Plan
 
-Notes: 
+Overview: 
 * Must have a working prototype with about half of the requirements implemented for part 4. There must be some server connectivity at this point. 
-* In order to release a proper prototype for part 4 we must ensure that we implement the main tasks that connect patients with their care providers (such as "add patients")
+* In order to release a proper prototype for part 4 we must ensure that we implement the main tasks that connect patients with their care providers (such as "add patients"). This ensures potential use from our prototype. 
 * A possible strategy is to implement riskier tasks earlier, such as adding geo locations, and mapping photos to body locations. 
   - These riskier tasks can be implemented as soon as we implement a problem list that we can add records to. Thus, we should get these simple tasks out of the way quickly. 
   - More comprehensive/time consuming tasks can be divided into teams of 2 or 3 members
@@ -17,11 +17,25 @@ Notes:
 *******
 
 
+**Release 1 (project part 4) (20/11/18):**
+
+Deliverables/Goals: 
+- Must have server connectivity for this release.
+  - Syncing and saving user data.
+  - User login functions.
+- Develop separate user functions needed for patients and care providers. 
+- ** Get small tasks out of the way early to start developing and testing more complex tasks.
+  - Have to be able to add records to problems in order to start testing photo addition/geo-location.
+- Get photo functionality fully incorporated in this release 
+  - Making photos consistent 
+  - Adding photos to records 
+  - Slideshow mode saved for part 5
+- If all goes well, start implementing geolocation before this release deadline (possibly finish it)
+
+
 _Use Cases and the User Stories that they cover:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
-
-**Release 1 (project part 4) (20/11/18):**
 
 - [ ] CreateAccount
   - [ ] US 03.01.01
@@ -66,6 +80,20 @@ _Use Cases and the User Stories that they cover:_
 
 *******
 **Release 2 (project part 5) (3/12/18):**
+
+_Use Cases and the User Stories that they cover:_
+
+Deliverables/Goals: 
+- Finish any possible underlying issues from project part 4.
+- Finish anything from project part 4 that we did not get to.
+- Finish  Search functions. 
+- Finish small tasks that were not key to project part 4 functionality
+  - Such as editing/deleting problems
+- Prepare product promotional view 
+- Prepare product demonstration 
+- If all is completed, work on "Wow Factor" functions
+
+
 - [ ] PatientSearchesRecordsOrProblems
 - [ ] CareProviderSearchesRecordsOrProblems
 - [ ] SearchByKeyword
