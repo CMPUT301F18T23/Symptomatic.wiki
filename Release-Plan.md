@@ -23,7 +23,7 @@ Deliverables/Goals:
 - Must have server connectivity for this release.
   - Syncing and saving user data.
   - User login functions.
-- Develop separate user functions needed for patients and care providers. 
+- Develop the separate user functions needed for patients and care providers. 
 - ** Get small tasks out of the way early to start developing and testing more complex tasks.
   - Have to be able to add records to problems in order to start testing photo addition/geo-location.
 - Get photo functionality fully incorporated in this release 
