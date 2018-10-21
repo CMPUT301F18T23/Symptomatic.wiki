@@ -81,7 +81,7 @@ _Use Cases and the User Stories that they cover:_
 *******
 **Release 2 (project part 5) (3/12/18):**
 
-_Use Cases and the User Stories that they cover:_
+
 
 Deliverables/Goals: 
 - Finish any possible underlying issues from project part 4.
@@ -93,6 +93,7 @@ Deliverables/Goals:
 - Prepare product demonstration 
 - If all is completed, work on "Wow Factor" functions
 
+_Use Cases and the User Stories that they cover:_
 
 - [ ] PatientSearchesRecordsOrProblems
 - [ ] CareProviderSearchesRecordsOrProblems
