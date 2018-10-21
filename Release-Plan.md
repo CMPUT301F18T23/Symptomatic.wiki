@@ -8,7 +8,7 @@ Overview:
   - Internal timelines should be created for each task depending on the number of members assigned to that task and the tasks complexity. 
 * Tasks that rely heavily on the completion of other tasks, such as searching for problems or records near a body-location, can be implemented later on (part 5) once we have successfully completed the relied upon task.
 * Must have a working prototype with about half of the requirements implemented for part 4. There must be some server connectivity at this point. 
-* In order to release a proper prototype for part 4 we must ensure that we implement the main tasks that connect patients with their care providers (such as "add patients"). This ensures potential use from our prototype. 
+* In order to release a proper prototype for part 4 we must ensure that we implement the main tasks that connect patients with their care providers (such as "add patients"). This ensures potential use from our prototype, and testing of server connectivity. 
 * Project part 5 contains additional objectives, such as _preparing a product promotional video._
   - We must keep this in mind when planning out our time management. 
 * We must prioritize time for testing prior to releases. Testing should be done early to ensure that we finish on schedule. 
