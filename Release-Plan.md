@@ -91,11 +91,11 @@ Deliverables/Goals:
 - Finish any possible underlying issues from project part 4.
 - Finish geolocation functionality if not yet complete. 
 - Finish  Search functions. 
-- Finish small tasks that were not key to project part 4 functionality
-  - Such as editing/deleting problems
-- Prepare product promotional view 
-- Prepare product demonstration 
-- If all is completed, work on "Wow Factor" functions
+- Finish small tasks that were not key to project part 4 functionality.
+  - Such as editing/deleting problems.
+- Prepare product promotional view. 
+- Prepare product demonstration. 
+- If all is completed, work on "Wow Factor" functions.
 
 _Use Cases and the User Stories that they cover:_
 
