@@ -27,7 +27,8 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 03.01.01
   - [ ] US 03.01.01
   - [ ] US 03.01.03
-- [ ] RecordProblem
+- [ ] Login
+- [ ] AddProblem
   - [ ] US 01.01.01
   - [ ] US 01.01.02
   - [ ] US 01.01.03
@@ -43,8 +44,13 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 02.08.01
   - [ ] US 09.01.01
   - [ ] US 09.01.02
+- [ ] SaveDate
+- [ ] SyncData
+- [ ] CheckConnectivity
 - [ ] MakePhotoConsistent
  - [ ] US 02.09.01
+- [ ] AddPhotoToRecord
+- [ ] ViewPhotos
 - [ ] ViewRecordsOfProblems 
   - [ ] US 02.01.01
 - [ ] ViewGeolocation
@@ -52,12 +58,16 @@ _Use Cases and the User Stories that they cover:_
 - [ ] ViewPatients
   - [ ] US 06.01.01
   - [ ] US 07.01.01
-- [ ] addPatients
+- [ ] AddPatient
   - [ ] US 07.01.01
+- [ ] ViewPatientProblems
+- [ ] AddBodyLocationToRecord
 
 
 *******
 **Release 2 (project part 5) (3/12/18):**
+- [ ] PatientSearchesRecordsOrProblems
+- [ ] CareProviderSearchesRecordsOrProblems
 - [ ] SearchByKeyword
   - [ ] US 04.01.01
 - [ ] SearchByGeoLocation
@@ -76,3 +86,4 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment
   - [ ] US 07.01.01
+- [ ] ViewMap
