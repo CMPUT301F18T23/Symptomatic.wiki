@@ -5,7 +5,7 @@
   - [User profile ](https://www.techopedia.com/definition/16137/user-profile)
 
 * Body:
-  - the main part of a plant or animal body especially as distinguished from limbs and head
+  - the main part of a plant or animal body especially as distinguished from limbs and head.
   - [Body](https://www.merriam-webster.com/dictionary/body) 
 
 
