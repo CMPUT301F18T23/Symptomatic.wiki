@@ -33,7 +33,7 @@ Deliverables/Goals:
 - Implement adding body location to photos with cutout doll 
 - If all goes well, start implementing geolocation before this release deadline.
 
-_Use Cases and the User Stories that they cover:_
+_Use Cases and the User Stories that they cover for this release:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
 
@@ -97,7 +97,7 @@ Deliverables/Goals:
 - Prepare product demonstration. 
 - If all is completed, work on "Wow Factor" functions.
 
-_Use Cases and the User Stories that they cover:_
+_Use Cases and the User Stories that they cover for this release:_
 
 - [ ] AddGeolocationToRecord
   - [ ] US 02.03.01
