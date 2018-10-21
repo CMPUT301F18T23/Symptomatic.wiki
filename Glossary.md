@@ -11,12 +11,12 @@
 
 * Care Provider (physician):
   - A person skilled in the art of healing.
-    - Specifically: one educate, clinically experienced, and licensed to practice medicine as usually distinguished from surgery
+    - Specifically: one educate, clinically experienced, and licensed to practice medicine as usually distinguished from surgery.
   - [physician](https://www.merriam-webster.com/dictionary/physician)
 
 
 * Patient:
-  - An individual awaiting or under medical care and treatment 
+  - An individual awaiting or under medical care and treatment.
   - [Patient](https://www.merriam-webster.com/dictionary/patient)
 
 
@@ -27,8 +27,8 @@
 
 
 * Record:
-  - A collection of related items of information (as in a database) treated as a unit 
-  - To set down in writing 
+  - A collection of related items of information (as in a database) treated as a unit. 
+  - To set down in writing. 
   - [Record ](https://www.merriam-webster.com/dictionary/records)
 
   - Note: Record has two uses within this application. You may wish to "Record a problem", or to "View a record".
@@ -38,6 +38,6 @@
   - [User ](https://www.dictionary.com/browse/user)
 
 * UserID (Username):
-  - a sequence of characters that identifies a user when logging onto a computer or website
+  - a sequence of characters that identifies a user when logging onto a computer or website.
   - [username](https://www.merriam-webster.com/dictionary/user%20id)
  
