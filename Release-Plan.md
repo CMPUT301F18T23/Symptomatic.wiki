@@ -31,8 +31,7 @@ Deliverables/Goals:
   - Adding photos to records 
   - Slideshow mode saved for part 5
 - Implement adding body location to photos with cutout doll 
-- If all goes well, start implementing geolocation before this release deadline (possibly finish it)
-
+- If all goes well, start implementing geolocation before this release deadline (possibly finish it).
 
 _Use Cases and the User Stories that they cover:_
 - [ ] --> Incomplete Task
