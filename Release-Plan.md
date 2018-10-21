@@ -29,8 +29,8 @@ Deliverables/Goals:
 - Get photo functionality fully incorporated in this release 
   - Making photos consistent 
   - Adding photos to records 
-  - Adding body location to photos 
   - Slideshow mode saved for part 5
+- Implement adding body location to photos with cutout doll 
 - If all goes well, start implementing geolocation before this release deadline (possibly finish it)
 
 
@@ -38,11 +38,11 @@ _Use Cases and the User Stories that they cover:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
 
+- [ ] Login
 - [ ] CreateAccount
   - [ ] US 03.01.01
   - [ ] US 03.01.01
   - [ ] US 03.01.03
-- [ ] Login
 - [ ] AddProblem
   - [ ] US 01.01.01
   - [ ] US 01.01.02
@@ -55,7 +55,6 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 02.04.01
   - [ ] US 02.05.01
   - [ ] US 02.06.01
-  - [ ] US 02.08.01
   - [ ] US 02.08.01
   - [ ] US 09.01.01
   - [ ] US 09.01.02
@@ -71,9 +70,6 @@ _Use Cases and the User Stories that they cover:_
   - [ ] 09.02.01
 - [ ] ViewRecordsOfProblems 
   - [ ] US 02.01.01
-- [ ] ViewGeolocation
-  - [ ] US 10.01.01
-  - [ ] US 10.02.01
 - [ ] ViewPatients
   - [ ] US 06.01.01
   - [ ] US 07.01.01
@@ -104,8 +100,13 @@ Deliverables/Goals:
 
 _Use Cases and the User Stories that they cover:_
 
-- [ ] PatientSearchesRecordsOrProblems
-- [ ] CareProviderSearchesRecordsOrProblems
+- [ ] AddGeolocationToRecord
+  - [ ] US 02.03.01
+- [ ] ViewGeolocation
+  - [ ] US 10.01.01
+  - [ ] US 10.02.01
+- [ ] ViewMap
+  - [ ] US 10.03.01
 - [ ] SearchByKeyword
   - [ ] US 04.01.01
 - [ ] SearchByGeoLocation
@@ -124,5 +125,3 @@ _Use Cases and the User Stories that they cover:_
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment
   - [ ] US 07.01.01
-- [ ] ViewMap
-  - [ ] US 10.03.01
