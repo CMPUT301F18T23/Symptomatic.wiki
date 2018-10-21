@@ -2,9 +2,26 @@
   - To include as a member of a group 
   - [Add](https://www.merriam-webster.com/dictionary/add)
 
+* Account (User profile):
+  - A collection of settings and information associated with a user. 
+  - [User profile ](https://www.techopedia.com/definition/16137/user-profile)
+
+* Body:
+  - the main part of a plant or animal body especially as distinguished from limbs and head
+  - [Body](https://www.merriam-webster.com/dictionary/body) 
+
+
+* Care Provider (physician):
+  - A person skilled in the art of healing.
+  - Specifically: one educate, clinically experienced, and licensed to practice medicine as usually distinguished from surgery
+  - [physician](https://www.merriam-webster.com/dictionary/physician)
+
+
 * Patient:
   - An individual awaiting or under medical care and treatment 
   - [Patient](https://www.merriam-webster.com/dictionary/patient)
+
+
 
 
 Note: Record has two uses within this application. You may wish to "Record a problem", or to "View a record".
@@ -14,5 +31,11 @@ Note: Record has two uses within this application. You may wish to "Record a pro
   - To set down in writing 
   - [Record ](https://www.merriam-webster.com/dictionary/records)
 
+* User:
+  - a person or thing that uses. (Uses the application)
+  - [User ](https://www.dictionary.com/browse/user)
 
-
+* UserID (Username):
+  - a sequence of characters that identifies a user when logging onto a computer or website
+  - [username](https://www.merriam-webster.com/dictionary/user%20id)
+ 
