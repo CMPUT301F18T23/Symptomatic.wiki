@@ -1,31 +1,30 @@
 
-
+**A**
 * Account (User profile):
   - A collection of settings and information associated with a user. 
   - [User profile ](https://www.techopedia.com/definition/16137/user-profile)
 
+**B**
 * Body:
   - the main part of a plant or animal body especially as distinguished from limbs and head.
   - [Body](https://www.merriam-webster.com/dictionary/body) 
 
-
+**C**
 * Care Provider (physician):
   - A person skilled in the art of healing.
     - Specifically: one educate, clinically experienced, and licensed to practice medicine as usually distinguished from surgery.
   - [physician](https://www.merriam-webster.com/dictionary/physician)
 
-
+**P**
 * Patient:
   - An individual awaiting or under medical care and treatment.
   - [Patient](https://www.merriam-webster.com/dictionary/patient)
-
 
 * Problem:
   - a problem that affects someone's health.
   - [Health Problem](https://www.collinsdictionary.com/dictionary/english/health-problem)
 
-
-
+**R**
 * Record:
   - A collection of related items of information (as in a database) treated as a unit. 
   - To set down in writing. 
@@ -33,6 +32,7 @@
 
   - Note: Record has two uses within this application. You may wish to "Record a problem", or to "View a record".
 
+**U**
 * User:
   - a person or thing that uses. (Uses the application)
   - [User ](https://www.dictionary.com/browse/user)
