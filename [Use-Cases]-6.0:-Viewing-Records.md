@@ -73,3 +73,53 @@
 
 <br/>
 </details>
+
+##  6.4 ViewGeolocation
+<details>
+<summary>Click here to expand.</summary>
+
+| _Use Case_ | ViewGeolocation |
+| --- | --- |
+| _**Brief Description**_ | User views the geolocation of a certain record on the map |
+| _**Trigger**_ | User selects the 'View Geolocation' option within a record. |
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | User is viewing a record that has an attached geolocation. |
+| _**Basic Flow**_ | 1. UI opens a map up, pinpointing the geolocation of the record. |
+| _**Alternative Flow**_ | N/A |
+| _**Exception Flow**_ | N/A |
+| _**Post-Condition**_ | On success, the map opens up showing the single geolocation|
+| _**Qualities**_ | N/A |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | ViewRecordsOfProblem |
+| _**Related Artifacts**_ | N/A |
+| _**Notes**_ | N/A |
+
+
+<br/>
+</details>
+
+##  6.5 ViewMap
+<details>
+<summary>Click here to expand.</summary>
+
+| _Use Case_ | ViewMap|
+| --- | --- |
+| _**Brief Description**_ | User views map, which shows all records that have a geolocation attached to it.  |
+| _**Trigger**_ | User presses the 'View map' option. |
+| _**Actor**_ | Patient, Care Provider |
+| _**Pre-Condition**_ | N/A |
+| _**Basic Flow**_ | 1. UI takes user to a map which will show records at their respective geolocation with a circle. The circle will have a number inside representing the number of records at the location. |
+| _**Alternative Flow**_ | N/A |
+| _**Exception Flow**_ | N/A |
+| _**Post-Condition**_ | On success, a map will open which will show all the records that have a geolocation attached to them. |
+| _**Qualities**_ | N/A |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | ViewGeolocation |
+| _**Notes**_ | N/A |
+
+
+<br/>
+</details>
