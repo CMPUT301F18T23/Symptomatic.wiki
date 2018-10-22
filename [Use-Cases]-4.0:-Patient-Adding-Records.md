@@ -67,7 +67,7 @@
 | _**Includes**_ | Login |
 | _**Extends**_ | AddPhotoToRecord|
 | _**Related Artifacts**_ | N/A|
-| _**Notes**_ |  |
+| _**Notes**_ | WOW Factor: Using the _Onion Skin_ technique, users can overlap their previous pictures with their current picture to make photos more consistent. |
 
 
 <br/>
