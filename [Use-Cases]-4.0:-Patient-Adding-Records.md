@@ -42,7 +42,7 @@
 | _**Includes**_ | Login |
 | _**Extends**_ | PatientAddRecord|
 | _**Related Artifacts**_ | MakePhotoConsistent |
-| _**Notes**_ |  |
+| _**Notes**_ |  N/A |
 
 
 <br/>
@@ -83,8 +83,7 @@
 | _**Trigger**_ | Patient chooses the "Add body location" option.|
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | Patient knows which photos they want to take |
-| _**Basic Flow**_ | 1. System opens camera view <br/>2. User takes photo  <br/>3. System saves photo <br/> 4. System prompts user to label the photo as front or back <br/> 5. User selects either front or back. <br/> 6. System prompts user to choose a point on the photo as the body location. <br/> 7. User chooses body location on the photo <br/> 8. System saves the body location <br/> 9. System returns to add record page 
-|
+| _**Basic Flow**_ | 1. System opens camera view <br/>2. User takes photo  <br/>3. System saves photo <br/> 4. System prompts user to label the photo as front or back <br/> 5. User selects either front or back. <br/> 6. System prompts user to choose a point on the photo as the body location. <br/> 7. User chooses body location on the photo <br/> 8. System saves the body location <br/> 9. System returns to add record page. |
 | _**Alternative Flow**_ | 4. User want to take more than one photo <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 Proceed through remaining steps in basic flow <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.2 User selects 'Add Body Location' again. |
 | _**Exception Flow**_ | 4A. User takes more than 2 body location photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.1 System throws exception and warns user of body location photo limit. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.2 System disregards additional photos. <br/><br/>  4B User's photos are bigger than 65536 bytes each. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4B.1 Photos compressed by system until requirement met. <br/> 5. User wants to retake photo <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1 Go to 2. |
 | _**Post-Condition**_ | On success, body-location is added to the record. |
