@@ -69,3 +69,27 @@
 | _**Notes**_ | N/A |
 
 </details>
+
+## 5.4 CareProviderAddsComment
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | CareProviderAddsComment |
+| --- | --- |
+| _**Brief Description**_ | Care provider adds a comment to one of their patient’s records |
+| _**Trigger**_ | Care provider chooses the ‘Add Comment’ option |
+| _**Actor**_ | Care Provider  |
+| _**Pre-Condition**_ | Care provider knows which problem and record they want to add a comment to |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to add a comment for the problem <br/> 2. The system takes the user to a different page with input blank <br/> 3. The user enters a comment for the record <br/> 4. The user saves the comment for the record |
+| _**Alternative Flow**_ |  2. User does not enter a comment for the record <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 do not save and prompt user to enter comment |
+| _**Exception Flow**_ | 4. User presses back without saving the comment <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 system confirms that user wants to exit without saving |
+| _**Post-Condition**_ | On success, the comment has been added and is viewable to both the care provider and patient for the selected record |
+| _**Qualities**_ | Comment is a required field |
+| _**Contraints**_ | N/A |
+| _**Includes**_ |  SaveData, SyncData, Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | N/A |
+| _**Notes**_ | (Optional) Comment length |
+
+</details>
