@@ -21,3 +21,28 @@
 | _**Notes**_ | N/A |
 
 </details>
+
+## 3.2 ViewProblemList
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | ViewProblemList |
+| --- | --- |
+| _**Brief Description**_ | Patient views a list of their problems |
+| _**Trigger**_ | The patient chooses the ‘View Problems List’ option |
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | Patient wants to view their past problems |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their problems <br/> 2. The system takes the user to a different activity that presents the list of their problems |
+| _**Alternative Flow**_ | 2. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying ‘Empty List’ |
+| _**Exception Flow**_ | N/A |
+| _**Post-Condition**_ | On success, the patient can view the list of their problems and its associated information including their title, date, and a number of records. |
+| _**Qualities**_ | The list should be scrollable, ordered and neat |
+| _**Contraints**_ | Each problem listed needs a title, start date and number of records |
+| _**Includes**_ | Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | DeleteProblem, EditProblem, PatientAddRecord |
+| _**Notes**_ | N/A |
+
+
+</details>
