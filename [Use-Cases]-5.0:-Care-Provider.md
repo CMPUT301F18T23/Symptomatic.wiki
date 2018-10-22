@@ -45,3 +45,27 @@
 | _**Notes**_ | N/A |
 
 </details>
+
+## 5.3 ViewPatientProblems
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | ViewPatientProblems |
+| --- | --- |
+| _**Brief Description**_ | Care provider wants to see a list of their patients’ problems  |
+| _**Trigger**_ | Care provider presses on “View Patient Problems” button |
+| _**Actor**_ | Care Provider  |
+| _**Pre-Condition**_ | Care provider has assigned patients  |
+| _**Basic Flow**_ | 1. System prompts user if they want to see patient problems <br/> 2. System takes user to different activity where the problems of their assigned patients are displayed |
+| _**Alternative Flow**_ |  2. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying ‘Empty List’ |
+| _**Exception Flow**_ | N/A |
+| _**Post-Condition**_ | On success, user can see the problems of the patients they are assigned to |
+| _**Qualities**_ | N/A |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | N/A |
+| _**Notes**_ | N/A |
+
+</details>
