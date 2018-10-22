@@ -21,3 +21,27 @@
 | _**Notes**_ | N/A |
 
 </details>
+
+## 5.2 ViewPatients
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | ViewPatients |
+| --- | --- |
+| _**Brief Description**_ | Care provider wants to look at a list of their assigned patients |
+| _**Trigger**_ | Care provider presses ‘View Patients’ button |
+| _**Actor**_ | Care Provider |
+| _**Pre-Condition**_ | Care provider wants to see a list of patients they are assigned to |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their patients <br/> 2. The system takes user to a different page that presents the list of their patients |
+| _**Alternative Flow**_ |  2. If the user has not added any patients <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying ‘Empty Patient List’ |
+| _**Exception Flow**_ | N/A |
+| _**Post-Condition**_ | On success, the list of their patients is displayed |
+| _**Qualities**_ | N/A |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | N/A |
+| _**Extends**_ | Login |
+| _**Related Artifacts**_ | N/A |
+| _**Notes**_ | N/A |
+
+</details>
