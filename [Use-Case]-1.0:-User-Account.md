@@ -1,5 +1,5 @@
 # <details><summary> 1.1: Login </summary>
-<p>
+
 | _Use Case_ | Login |
 | --- | --- |
 | _**Brief Description**_ | User can login with their unique UserID to their account |
@@ -18,7 +18,7 @@
 | _**Notes**_ | N/A |
 
 
-</p>
+
 </details>
 <br/>
 #2.2: Creating an Account 
