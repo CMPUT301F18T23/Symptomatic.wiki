@@ -1,4 +1,4 @@
-# <details><summary> 1.1: Login </summary>
+# 1.1: Login 
 
 | _Use Case_ | Login |
 | --- | --- |
@@ -18,8 +18,6 @@
 | _**Notes**_ | N/A |
 
 
-
-<details>
 <br/>
 #2.2: Creating an Account 
 
