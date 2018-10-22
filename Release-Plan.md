@@ -129,6 +129,6 @@ _Use Cases and the User Stories that they cover for this release:_
 
 *******
 
-- [ ] Wow Factors
+- [ ] Wow Factors: 
    - [ ] overlapping old photos with new photos (onion skin)
 
