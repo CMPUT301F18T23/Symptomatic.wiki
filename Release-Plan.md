@@ -125,3 +125,10 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment
   - [ ] US 07.01.01
+
+
+*******
+
+- [ ] Wow Factors
+   - [ ] overlapping old photos with new photos (onion skin)
+
