@@ -23,8 +23,6 @@
 
 </details>
 
-<br>
-
 <details>
 <summary>1.2 Create an Account</summary> 
 
@@ -50,3 +48,4 @@
 | _**Notes**_ | (Optional) Check if email and/or phone number exists |
 
 </details>
+
