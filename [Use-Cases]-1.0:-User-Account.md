@@ -1,5 +1,6 @@
-# 1.1: Login 
-
+<details>
+<summary># 1.1: Login</summary> 
+<br/>
 | _Use Case_ | Login |
 | --- | --- |
 | _**Brief Description**_ | User can login with their unique UserID to their account |
@@ -17,7 +18,7 @@
 | _**Related Artifacts**_ | CreateAccount |
 | _**Notes**_ | N/A |
 
-
+<details>
 <br/>
 
 # 1.2: Creating an Account 
