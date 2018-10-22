@@ -2,8 +2,10 @@
 ***
 Login
 
-![Login](https://imgur.com/GuCL5Zu.png)<br/>
-Home Page <br/>
+![Login](https://imgur.com/GuCL5Zu.png)
+
+Home Page 
+
 ![Home Page](https://imgur.com/UHDQvQl.png)<br/>
 Create Account<br/>
 ![Create Account](https://imgur.com/6cMhURU.png)<br/>
