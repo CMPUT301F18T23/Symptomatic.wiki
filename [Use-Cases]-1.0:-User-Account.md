@@ -21,7 +21,7 @@
 | _**Related Artifacts**_ | CreateAccount |
 | _**Notes**_ | N/A |
 
-<details>
+</details>
 
 <br>
 
@@ -49,4 +49,4 @@
 | _**Related Artifacts**_ | N/A |
 | _**Notes**_ | (Optional) Check if email and/or phone number exists |
 
-<details>
+</details>
