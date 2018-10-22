@@ -21,9 +21,8 @@
 | _**Related Artifacts**_ | CreateAccount |
 | _**Notes**_ | N/A |
 
-<details>
 
-<details>
+
 <summary>1.2 Create an Account</summary> 
 <br>
 
