@@ -50,7 +50,7 @@
 
 
 ##  6.3 SlideshowMode
-US 02.10.01
+**User Story:** US 02.10.01
 <details>
 <summary>Click here to expand.</summary>
 
