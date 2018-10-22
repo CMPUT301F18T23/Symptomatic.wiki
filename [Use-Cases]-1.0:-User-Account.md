@@ -21,10 +21,13 @@
 | _**Related Artifacts**_ | CreateAccount |
 | _**Notes**_ | N/A |
 
+<details>
 
-
-<summary>1.2 Create an Account</summary> 
 <br>
+
+<details>
+<summary>1.2 Create an Account</summary> 
+
 
 
 # 1.2: Creating an Account 
