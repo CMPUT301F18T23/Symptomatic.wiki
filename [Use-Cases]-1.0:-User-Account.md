@@ -1,4 +1,4 @@
-# 1.1: Login
+## 1.1: Login
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -21,7 +21,8 @@
 | _**Notes**_ | N/A |
 
 </details>
-# 1.2: Creating an Account 
+
+## 1.2: Creating an Account 
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -45,7 +46,7 @@
 
 </details>
 
-# 1.3: Editing Contact information
+## 1.3: Editing Contact information
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -71,7 +72,7 @@
 
 </details>
 
-# 1.4: Viewing a Profile
+## 1.4: Viewing a Profile
 
 <details>
 <summary>Click here to expand. </summary> 
