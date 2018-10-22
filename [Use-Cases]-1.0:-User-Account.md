@@ -1,6 +1,9 @@
 <details>
-<summary># 1.1: Login</summary> 
-<br/>
+<summary>1.1 Login</summary> 
+<br>
+
+# 1.1: Login
+
 | _Use Case_ | Login |
 | --- | --- |
 | _**Brief Description**_ | User can login with their unique UserID to their account |
@@ -19,7 +22,11 @@
 | _**Notes**_ | N/A |
 
 <details>
-<br/>
+
+<details>
+<summary>1.2 Create an Account</summary> 
+<br>
+
 
 # 1.2: Creating an Account 
 
@@ -39,3 +46,5 @@
 | _**Extends**_ | Login |
 | _**Related Artifacts**_ | N/A |
 | _**Notes**_ | (Optional) Check if email and/or phone number exists |
+
+<details>
