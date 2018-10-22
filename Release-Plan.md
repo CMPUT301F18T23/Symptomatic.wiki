@@ -63,9 +63,9 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 08.01.01
 - [ ] CheckConnectivity
 - [ ] MakePhotoConsistent
- - [ ] US 02.09.01
+  - [ ] US 02.09.01
 - [ ] AddPhotoToRecord
- - [ ] US 09.03.01
+  - [ ] US 09.03.01
 - [ ] ViewPhotos
   - [ ] 09.02.01
 - [ ] ViewRecordsOfProblems 
