@@ -71,3 +71,27 @@
 | _**Notes**_ | (Optional) Check if email and/or phone number exists |
 
 </details>
+
+<details>
+<summary>1.4 Viewing a Profile</summary> 
+
+# 1.4: Viewing a Profile
+
+| _Use Case_ | View Profile |
+| --- | --- |
+| _**Brief Description**_ | The user can select a UserID and view that account’s profile with their corresponding contact information. |
+| _**Trigger**_ | User selects UserID |
+| _**Actor**_ | Patient, Care Provider |
+| _**Pre-Condition**_ | The user knows the UserID  |
+| _**Basic Flow**_ |1. The system prompts the user to select a UserID <br/> 2. The system takes user to a different page that presents the profile of the selected UserID |
+| _**Alternative Flow**_ | 2. If the user selected the wrong UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User exits from the profile and is taken to the previous activity |
+| _**Exception Flow**_ | N/A |
+| _**Post-Condition**_ | On success, the user can see the corresponding contact information that belongs to that UserID |
+| _**Qualities**_ | N/A |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | EditContactInfo |
+| _**Notes**_ | N/A |
+
+<details/>
