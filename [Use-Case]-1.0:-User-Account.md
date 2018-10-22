@@ -19,7 +19,7 @@
 
 
 
-</details>
+<details>
 <br/>
 #2.2: Creating an Account 
 
