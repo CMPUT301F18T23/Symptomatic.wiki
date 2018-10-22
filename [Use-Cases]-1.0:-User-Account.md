@@ -1,7 +1,7 @@
-<details>
-<summary>1.1 Login</summary> 
-
 # 1.1: Login
+
+<details>
+<summary>Click here to expand. </summary> 
 
 | _Use Case_ | Login |
 | --- | --- |
@@ -21,13 +21,10 @@
 | _**Notes**_ | N/A |
 
 </details>
+# 1.2: Creating an Account 
 
 <details>
-<summary>1.2 Create an Account</summary> 
-
-
-
-# 1.2: Creating an Account 
+<summary>Click here to expand. </summary> 
 
 | _Use Case_ | CreateAccount |
 | --- | --- |
@@ -48,10 +45,12 @@
 
 </details>
 
-<details>
-<summary>1.3 Editing Contact information</summary> 
-
 # 1.3: Editing Contact information
+
+<details>
+<summary>Click here to expand. </summary> 
+
+
 
 | _Use Case_ | EditContactInfo |
 | --- | --- |
@@ -72,10 +71,12 @@
 
 </details>
 
-<details>
-<summary>1.4 Viewing a Profile</summary> 
-
 # 1.4: Viewing a Profile
+
+<details>
+<summary>Click here to expand. </summary> 
+
+
 
 | _Use Case_ | View Profile |
 | --- | --- |
