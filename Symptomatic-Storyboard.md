@@ -1,3 +1,22 @@
 https://balsamiq.cloud/siaa5m7/p5bisjt 
 ![Add Patient](https://i.imgur.com/7UIbLsM.png)
 ![Add Problem](https://imgur.com/o25MA2D.png)
+![Add Record](https://imgur.com/O6uYw5s.png)
+![Body View](https://imgur.com/a2E2reb.png)
+![Create Account](https://imgur.com/6cMhURU.png)
+![Edit Account](https://imgur.com/qnu9ruP.png)
+![Edit Problem](https://imgur.com/bzU70QE.png)
+![Edit Record](https://imgur.com/s2iG5WC.png)
+![Home Page](https://imgur.com/UHDQvQl.png)
+![Login](https://imgur.com/a/w2Z5Qty.png)
+![Map View](https://imgur.com/jSKD14D.png)
+![Search](https://imgur.com/MgEihLG.png)
+![Search Results](https://imgur.com/DtcWeVG.png)
+![View Contact Information](https://imgur.com/9iYJmJf.png)
+![View Full Problem](https://imgur.com/bbJHAQA.png)
+![View Full Record](https://imgur.com/v0mVtOR.png)
+![View Patients](https://imgur.com/M22zCwJ.png)
+![View Problems](https://imgur.com/DsBLkZz.png)
+![View Records](https://imgur.com/k8cZqOH.png)
+
+
