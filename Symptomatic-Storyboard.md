@@ -8,7 +8,7 @@ https://balsamiq.cloud/siaa5m7/p5bisjt
 ![Edit Problem](https://imgur.com/bzU70QE.png)
 ![Edit Record](https://imgur.com/s2iG5WC.png)
 ![Home Page](https://imgur.com/UHDQvQl.png)
-![Login](https://imgur.com/a/w2Z5Qty.png)
+![Login](https://imgur.com/GuCL5Zu.png)
 ![Map View](https://imgur.com/jSKD14D.png)
 ![Search](https://imgur.com/MgEihLG.png)
 ![Search Results](https://imgur.com/DtcWeVG.png)
