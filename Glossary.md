@@ -10,6 +10,7 @@
   - [Body](https://www.merriam-webster.com/dictionary/body) 
 * Body location photo:
   - Photograph of body part. 
+  - See: [Body](https://www.merriam-webster.com/dictionary/body) and [location](https://www.collinsdictionary.com/dictionary/english/location)
 
 **C**
 * Care Provider (physician):
@@ -21,6 +22,11 @@
 * Geolocation:
   - Geolocation is the process of finding, determining and providing the exact location of a computer, networking device or equipment. 
   - [geolocation](https://www.techopedia.com/definition/1935/geolocation)
+
+**L**
+* Location:
+  - The location of someone or something is their exact position.
+  - [location](https://www.collinsdictionary.com/dictionary/english/location)
 
 **P**
 * Patient:
