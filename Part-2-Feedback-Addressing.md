@@ -12,7 +12,7 @@ Release Planning:
 ***
 
 Glossary and Information Sources:
-- [ ] Add copy of the license to wiki
+- [X] Add copy of the license to wiki
 - [ ] Add missing terms (body location photo, geolocation)
 - [ ] Fix type on care provider description 
 
