@@ -13,6 +13,6 @@ Release Planning:
 
 Glossary and Information Sources:
 - [X] Add copy of the license to wiki
-- [ ] Add missing terms (body location photo, geolocation)
+- [X] Add missing terms (body location photo, geolocation)
 - [X] Fix typo on care provider description 
 
