@@ -12,7 +12,7 @@
 **C**
 * Care Provider (physician):
   - A person skilled in the art of healing.
-    - Specifically: one educate, clinically experienced, and licensed to practice medicine as usually distinguished from surgery.
+    - Specifically: one educated, clinically experienced, and licensed to practice medicine as usually distinguished from surgery.
   - [physician](https://www.merriam-webster.com/dictionary/physician)
 
 **P**
