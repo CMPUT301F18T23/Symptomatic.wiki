@@ -13,6 +13,9 @@ Release Planning:
 
 Glossary and Information Sources:
 - [X] Add copy of the license to wiki
+   - License added  
 - [X] Add missing terms (body location photo, geolocation)
+   - Terms added
 - [X] Fix typo on care provider description 
+   - Typo Fixed 
 
