@@ -8,6 +8,8 @@
 * Body:
   - the main part of a plant or animal body especially as distinguished from limbs and head.
   - [Body](https://www.merriam-webster.com/dictionary/body) 
+* Body location photo:
+  - Photograph of body part. 
 
 **C**
 * Care Provider (physician):
