@@ -15,6 +15,11 @@
     - Specifically: one educated, clinically experienced, and licensed to practice medicine as usually distinguished from surgery.
   - [physician](https://www.merriam-webster.com/dictionary/physician)
 
+**G**
+* Geolocation:
+  - Geolocation is the process of finding, determining and providing the exact location of a computer, networking device or equipment. 
+  - [geolocation](https://www.techopedia.com/definition/1935/geolocation)
+
 **P**
 * Patient:
   - An individual awaiting or under medical care and treatment.
