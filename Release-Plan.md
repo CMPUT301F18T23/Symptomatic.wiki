@@ -124,7 +124,7 @@ Deliverables/Goals:
 - Prepare product promotional view. 
 - Prepare product demonstration. 
 - If all is completed, work on "Wow Factor" functions.
-- *** Must make time for integration and functions testing throughout 
+- *** Must make time for integration and functions testing throughout.
 
 Delegation of tasks:
 - Note: More comprehensive/time consuming tasks are comprised of 2 members.
@@ -139,13 +139,14 @@ Delegation of tasks:
 - Ahzam:
   - Geolocation and map functionality.
 - Aaron:
-  - User contact info
-  - Care provider adds comment
-  - Deleting/editing problems  
+  - User contact info.
+  - Care provider adds comment.
+  - Deleting/editing problems.  
 - Amy: 
-  - Search functionality
+  - Search functionality.
 
 _Use Cases and the User Stories that they cover for this release:_
+
 Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
 - [ ] AddGeolocationToRecord--Nick & Ahzam
