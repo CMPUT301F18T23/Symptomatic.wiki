@@ -7,6 +7,7 @@ Requirements Specification:
 - [ ] Use case for adding a GeoLocation to a record added.
 </br>
 User Interface Mockup & Storyboard:
+
 ***
 
 Release Planning:
