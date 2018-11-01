@@ -124,32 +124,51 @@ Deliverables/Goals:
 - If all is completed, work on "Wow Factor" functions.
 - *** Must make time for integration and functions testing throughout 
 
+Delegation of tasks:
+- Note: More comprehensive/time consuming tasks are comprised of 2 members.
+- Nick:
+  - Geolocation and map functionality.
+- Ryan: 
+  - Slideshow mode.
+  - Viewing user profiles.
+
+- Helen:
+  - Search functionality.
+- Ahzam:
+  - Geolocation and map functionality.
+- Aaron:
+  - User contact info
+  - Care provider adds comment
+  - Deleting/editing problems  
+- Amy: 
+  - Search functionality
+
 _Use Cases and the User Stories that they cover for this release:_
 
-- [ ] AddGeolocationToRecord
+- [ ] AddGeolocationToRecord--Nick & Ahzam
   - [ ] US 02.03.01
-- [ ] ViewGeolocation
+- [ ] ViewGeolocation--Nick & Ahzam
   - [ ] US 10.01.01
   - [ ] US 10.02.01
-- [ ] ViewMap
+- [ ] ViewMap--Nick & Ahzam
   - [ ] US 10.03.01
-- [ ] SearchByKeyword
+- [ ] SearchByKeyword--Helen & Amy
   - [ ] US 04.01.01
-- [ ] SearchByGeoLocation
+- [ ] SearchByGeoLocation--Helen & Amy
   - [ ] US 04.02.01
-- [ ] SearchByBodyLocation
+- [ ] SearchByBodyLocation--Helen & Amy
   - [ ] US 04.02.01
-- [ ] EditContactInfo
+- [ ] EditContactInfo--Aaron
   - [ ] US 03.02.01
-- [ ] EditProblem
+- [ ] EditProblem--Aaron
   - [ ] US 01.03.01
-- [ ] DeleteProblem
+- [ ] DeleteProblem--Aaron
   - [ ] US 01.04.01
-- [ ] SlideShowMode
+- [ ] SlideShowMode--Ryan
   - [ ] US 02.10.01
-- [ ] ViewProfile
+- [ ] ViewProfile--Ryan
   - [ ] US 03.03.01
-- [ ] CareProviderAddsComment
+- [ ] CareProviderAddsComment--Aaron
   - [ ] US 07.01.01
 - [ ] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
