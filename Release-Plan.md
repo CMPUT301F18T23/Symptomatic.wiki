@@ -35,6 +35,26 @@ Deliverables/Goals:
 - If all goes well, start implementing geolocation before this release deadline.
 - *** Must make time for integration and functions testing throughout 
 
+Delegation of tasks:
+- Note: More comprehensive/time consuming tasks are comprised of 2 members.
+-Nick:
+  -User login and creating accounts
+  - User records functionality
+-Ryan: 
+ - Server connectivity (saving and syncing data)
+ - Adding body location to records 
+-Helen:
+ - Photo functionality such as making photos consistent and adding photos to records. 
+-Ahzam:
+ - Care provider functionality 
+-Aaron:
+ - Server connectivity (saving and syncing data)
+ - Adding body location to records 
+-Amy: 
+ - User problems functionality
+ -  Photo functionality such as making photos consistent and adding photos to records. 
+
+
 _Use Cases and the User Stories that they cover for this release:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
