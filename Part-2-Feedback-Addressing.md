@@ -6,7 +6,7 @@ User Interface Mockup & Storyboard:
 
 Release Planning:
 - [X] Organize in terms of priority
-   - The use cases are not ordered by their priority for each release. The Highest priority at the top and the lowest priority at the bottom. (Besides testing)
+   - The use cases are now ordered by their priority for each release. The Highest priority at the top and the lowest priority at the bottom. (Besides testing)
 - [X] Explicit delegation of tasks 
   - Specific tasks have now been delegated to team members.
 - [X] Dedicate time to functional/integration testing 
