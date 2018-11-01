@@ -59,7 +59,7 @@ _Use Cases and the User Stories that they cover for this release:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
 
-Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom.
+Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
 - [ ] Login--Nick
 - [ ] CreateAccount--Nick
@@ -146,7 +146,7 @@ Delegation of tasks:
   - Search functionality
 
 _Use Cases and the User Stories that they cover for this release:_
-Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom.
+Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
 - [ ] AddGeolocationToRecord--Nick & Ahzam
   - [ ] US 02.03.01
