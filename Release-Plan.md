@@ -18,7 +18,7 @@ Overview:
 *******
 
 
-**Release 1 (project part 4) (20/11/18):**
+# **Release 1 (project part 4) (20/11/18):**
 
 Deliverables/Goals: 
 - Must have server connectivity for this release.
@@ -55,7 +55,7 @@ Delegation of tasks:
   -  Photo functionality such as making photos consistent and adding photos to records. 
 
 
-_Use Cases and the User Stories that they cover for this release:_
+**_Use Cases and the User Stories that they cover for this release:_**
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
 
@@ -111,7 +111,7 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 
 
 *******
-**Release 2 (project part 5) (3/12/18):**
+# **Release 2 (project part 5) (3/12/18):**
 
 
 
@@ -145,7 +145,7 @@ Delegation of tasks:
 - Amy: 
   - Search functionality.
 
-_Use Cases and the User Stories that they cover for this release:_
+**_Use Cases and the User Stories that they cover for this release:_**
 
 Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
