@@ -33,6 +33,7 @@ Deliverables/Goals:
   - Slideshow mode saved for part 5
 - Implement adding body location to photos with cutout doll 
 - If all goes well, start implementing geolocation before this release deadline.
+- *** Must make time for integration and functions testing throughout 
 
 _Use Cases and the User Stories that they cover for this release:_
 - [ ] --> Incomplete Task
@@ -81,6 +82,8 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 11.02.01
   - [ ] US 11.03.01
   - [ ] US 11.04.01
+- [ ] Integration testing 
+- [ ] Functional testing 
 
 
 *******
@@ -97,6 +100,7 @@ Deliverables/Goals:
 - Prepare product promotional view. 
 - Prepare product demonstration. 
 - If all is completed, work on "Wow Factor" functions.
+- *** Must make time for integration and functions testing throughout 
 
 _Use Cases and the User Stories that they cover for this release:_
 
@@ -125,10 +129,12 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment
   - [ ] US 07.01.01
+- [ ] Integration testing 
+- [ ] Functional testing 
+
 
 
 *******
 
 - [ ] Wow Factors: 
    - [ ] overlapping old photos with new photos (onion skin)
-
