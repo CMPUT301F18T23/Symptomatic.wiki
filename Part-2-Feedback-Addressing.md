@@ -5,7 +5,7 @@ Requirements Specification:
 - [ ] Lacking exceptions considering loading data.
    - Use cases that require loading need to have exceptions where the loading process fails.
 - [X] User can now choose between setting a date, or leaving it blank for the current date/time.
-- [ ] Use case for adding a GeoLocation to a record added.
+- [X] Use case for adding a GeoLocation to a record added.
 </br>
 
 ***
