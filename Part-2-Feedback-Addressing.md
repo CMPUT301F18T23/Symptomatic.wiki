@@ -1,6 +1,7 @@
+***
 
 Requirements Specification:
-***
+
 - [ ] Lacking exceptions considering loading data.
    - Use cases that require loading need to have exceptions where the loading process fails.
 - [X] User can now choose between setting a date, or leaving it blank for the current date/time.
@@ -11,7 +12,7 @@ Requirements Specification:
 User Interface Mockup & Storyboard:
 
 
-
+***
 Release Planning:
 - [X] Organize in terms of priority
    - The use cases are now ordered by their priority for each release. The Highest priority at the top and the lowest priority at the bottom. (Besides testing)
