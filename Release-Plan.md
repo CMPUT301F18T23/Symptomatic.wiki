@@ -37,20 +37,20 @@ Deliverables/Goals:
 
 Delegation of tasks:
 - Note: More comprehensive/time consuming tasks are comprised of 2 members.
--Nick:
+- Nick:
   -User login and creating accounts
   - User records functionality
--Ryan: 
+- Ryan: 
  - Server connectivity (saving and syncing data)
  - Adding body location to records 
--Helen:
+- Helen:
  - Photo functionality such as making photos consistent and adding photos to records. 
--Ahzam:
+- Ahzam:
  - Care provider functionality 
--Aaron:
+- Aaron:
  - Server connectivity (saving and syncing data)
  - Adding body location to records 
--Amy: 
+- Amy: 
  - User problems functionality
  -  Photo functionality such as making photos consistent and adding photos to records. 
 
