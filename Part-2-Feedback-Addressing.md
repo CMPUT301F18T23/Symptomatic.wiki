@@ -7,15 +7,15 @@ User Interface Mockup & Storyboard:
 Release Planning:
 - [ ] Organize in terms of priority
 - [ ] Explicit delegation of tasks 
-- [ ] Dedicate time to functional/integration testing 
+- [X] Dedicate time to functional/integration testing 
+  - Functional and integration testing have now been added to our release plans for both project part 4 and project part 5. 
 
 ***
 
 Glossary and Information Sources:
 - [X] Add copy of the license to wiki
-   - License added  
+   - License added.
 - [X] Add missing terms (body location photo, geolocation)
-   - Terms added
+   - Terms added.
 - [X] Fix typo on care provider description 
-   - Typo Fixed 
-
+   - Typo Fixed. 
