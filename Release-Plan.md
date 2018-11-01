@@ -83,7 +83,9 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 11.03.01
   - [ ] US 11.04.01
 - [ ] Integration testing 
+  - This will be a continuous process throughout the development. 
 - [ ] Functional testing 
+  - This will be a continuous process throughout the development. 
 
 
 *******
@@ -130,7 +132,9 @@ _Use Cases and the User Stories that they cover for this release:_
 - [ ] CareProviderAddsComment
   - [ ] US 07.01.01
 - [ ] Integration testing 
+  - This will be a continuous process throughout the development. 
 - [ ] Functional testing 
+  - This will be a continuous process throughout the development. 
 
 
 
