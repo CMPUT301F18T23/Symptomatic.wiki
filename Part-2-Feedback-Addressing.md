@@ -6,7 +6,8 @@ User Interface Mockup & Storyboard:
 
 Release Planning:
 - [ ] Organize in terms of priority
-- [ ] Explicit delegation of tasks 
+- [X] Explicit delegation of tasks 
+  - Specific tasks have now been delegated to team members.
 - [X] Dedicate time to functional/integration testing 
   - Functional and integration testing have now been added to our release plans for both project part 4 and project part 5. 
 
