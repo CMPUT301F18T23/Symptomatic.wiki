@@ -39,18 +39,18 @@ _Use Cases and the User Stories that they cover for this release:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
 
-- [ ] Login
-- [ ] CreateAccount
+- [ ] Login--Nick
+- [ ] CreateAccount--Nick
   - [ ] US 03.01.01
   - [ ] US 03.01.01
   - [ ] US 03.01.03
-- [ ] AddProblem
+- [ ] AddProblem--Amy
   - [ ] US 01.01.01
   - [ ] US 01.01.02
   - [ ] US 01.01.03
-- [ ] ViewProblemList
+- [ ] ViewProblemList--Amy
   - [ ] US 01.02.01 
-- [ ] PatientAddsRecord 
+- [ ] PatientAddsRecord--Nick
   - [ ] US 01.05.01
   - [ ] US 02.02.01
   - [ ] US 02.04.01
@@ -59,32 +59,32 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 02.08.01
   - [ ] US 09.01.01
   - [ ] US 09.01.02
-- [ ] SaveDate
-- [ ] SyncData
+- [ ] SaveDate--Ryan & Aaron
+- [ ] SyncData--Ryan & Aaron
   - [ ] US 08.01.01
-- [ ] CheckConnectivity
-- [ ] MakePhotoConsistent
+- [ ] CheckConnectivity--Ryan & Aaron
+- [ ] MakePhotoConsistent--Amy & Helen
   - [ ] US 02.09.01
-- [ ] AddPhotoToRecord
+- [ ] AddPhotoToRecord--Amy & Helen
   - [ ] US 09.03.01
-- [ ] ViewPhotos
+- [ ] ViewPhotos--Amy & Helen
   - [ ] 09.02.01
-- [ ] ViewRecordsOfProblems 
+- [ ] ViewRecordsOfProblems--Nick
   - [ ] US 02.01.01
-- [ ] ViewPatients
+- [ ] ViewPatients--Ahzam
   - [ ] US 06.01.01
   - [ ] US 07.01.01
-- [ ] AddPatient
+- [ ] AddPatient--Ahzam
   - [ ] US 07.01.01
-- [ ] ViewPatientProblems
-- [ ] AddBodyLocationToRecord
+- [ ] ViewPatientProblems--Ahzam
+- [ ] AddBodyLocationToRecord--Ryan & Aaron 
   - [ ] US 11.01.01
   - [ ] US 11.02.01
   - [ ] US 11.03.01
   - [ ] US 11.04.01
-- [ ] Integration testing 
+- [ ] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
-- [ ] Functional testing 
+- [ ] Functional testing--Entire group 
   - This will be a continuous process throughout the development. 
 
 
@@ -131,9 +131,9 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment
   - [ ] US 07.01.01
-- [ ] Integration testing 
+- [ ] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
-- [ ] Functional testing 
+- [ ] Functional testing--Entire group  
   - This will be a continuous process throughout the development. 
 
 
