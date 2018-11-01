@@ -98,4 +98,27 @@
 <br/>
 </details>
 
+##  4.4 AddGeoLocationToRecord
+<details>
+<summary>Click here to expand.</summary>
 
+| _Use Case_ | AddGeoLocationToRecord|
+| --- | --- |
+| _**Brief Description**_ | Patient adds a geo location to a record |
+| _**Trigger**_ | Patient chooses the "Add geolocation" option.|
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | Patient knows which location they want to add |
+| _**Basic Flow**_ | 1. System opens map view <br/>2. User pins location  <br/>3. System saves location <br/> 4. System returns to record page. |
+| _**Alternative Flow**_ | 1. User cancels selection. </br> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System returns to record view. |
+| _**Exception Flow**_ | N/A |
+| _**Post-Condition**_ | On success, entered geolocation is added to the record. |
+| _**Qualities**_ | N/A |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | PatientAddRecord|
+| _**Related Artifacts**_ | N/A |
+| _**Notes**_ | N/A |
+
+
+<br/>
+</details>
