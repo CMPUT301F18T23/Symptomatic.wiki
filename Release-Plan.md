@@ -59,6 +59,8 @@ _Use Cases and the User Stories that they cover for this release:_
 - [ ] --> Incomplete Task
 - [X] --> Completed Task
 
+Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom.
+
 - [ ] Login--Nick
 - [ ] CreateAccount--Nick
   - [ ] US 03.01.01
@@ -144,6 +146,7 @@ Delegation of tasks:
   - Search functionality
 
 _Use Cases and the User Stories that they cover for this release:_
+Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom.
 
 - [ ] AddGeolocationToRecord--Nick & Ahzam
   - [ ] US 02.03.01
@@ -158,6 +161,10 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 04.02.01
 - [ ] SearchByBodyLocation--Helen & Amy
   - [ ] US 04.02.01
+- [ ] ViewProfile--Ryan
+  - [ ] US 03.03.01
+- [ ] CareProviderAddsComment--Aaron
+  - [ ] US 07.01.01
 - [ ] EditContactInfo--Aaron
   - [ ] US 03.02.01
 - [ ] EditProblem--Aaron
@@ -166,10 +173,6 @@ _Use Cases and the User Stories that they cover for this release:_
   - [ ] US 01.04.01
 - [ ] SlideShowMode--Ryan
   - [ ] US 02.10.01
-- [ ] ViewProfile--Ryan
-  - [ ] US 03.03.01
-- [ ] CareProviderAddsComment--Aaron
-  - [ ] US 07.01.01
 - [ ] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
 - [ ] Functional testing--Entire group  
