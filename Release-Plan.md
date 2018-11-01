@@ -33,7 +33,7 @@ Deliverables/Goals:
   - Slideshow mode saved for part 5
 - Implement adding body location to photos with cutout doll 
 - If all goes well, start implementing geolocation before this release deadline.
-- *** Must make time for integration and functions testing throughout 
+- *** Must make time for integration and functional testing throughout 
 
 Delegation of tasks:
 - Note: More comprehensive/time consuming tasks are comprised of 2 members.
@@ -124,7 +124,7 @@ Deliverables/Goals:
 - Prepare product promotional view. 
 - Prepare product demonstration. 
 - If all is completed, work on "Wow Factor" functions.
-- *** Must make time for integration and functions testing throughout.
+- *** Must make time for integration and functional testing throughout.
 
 Delegation of tasks:
 - Note: More comprehensive/time consuming tasks are comprised of 2 members.
