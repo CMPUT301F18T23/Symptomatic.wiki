@@ -86,8 +86,8 @@
 | _**Actor**_ | Patient, Care Provider |
 | _**Pre-Condition**_ | The user knows the UserID  |
 | _**Basic Flow**_ |1. The system prompts the user to select a UserID <br/> 2. The system takes user to a different page that presents the profile of the selected UserID |
-| _**Alternative Flow**_ | 2. If the user selected the wrong UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User exits from the profile and is taken to the previous activity |
-| _**Exception Flow**_ | N/A |
+| _**Alternative Flow**_ | 2A. If the user selected the wrong UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User exits from the profile and is taken to the previous activity |
+| _**Exception Flow**_ | 2B. System is unable to load photos due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying "Unable to load profile. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity <br/> 
 | _**Post-Condition**_ | On success, the user can see the corresponding contact information that belongs to that UserID |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
