@@ -8,12 +8,12 @@
 | _**Trigger**_ | User presses on a problem |
 | _**Actor**_ | Patient, Care Provider |
 | _**Pre-Condition**_ | A problem exists that the user can view |
-| _**Basic Flow**_ | 1. UI displays all records associated with selected problem. |
+| _**Basic Flow**_ | 1. System displays all records associated with selected problem. |
 | _**Alternative Flow**_ | N/A |
-| _**Exception Flow**_ | 1. Problem has no records <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 UI displays message saying "Empty Records List". |
-| _**Post-Condition**_ | On success, UI shows all records associated with a problem |
+| _**Exception Flow**_ | 1A. Problem has no records <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Empty Records List". <br/> 1B. System  is unable to load records due to lost Internet connection <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Unable to load records. Please make sure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1C.2 System returns to previous activity <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1C. System is unable to load records due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1C.1 System displays message and prompts user saying "Unable to load records due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1C.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1C.3 Go back to 1 |
+| _**Post-Condition**_ | On success, system shows all records associated with a problem |
 | _**Qualities**_ | N/A |
-| _**Contraints**_ | N/A |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A  |
 | _**Related Artifacts**_ | N/A |
