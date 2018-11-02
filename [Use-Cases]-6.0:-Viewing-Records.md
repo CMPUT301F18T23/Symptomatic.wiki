@@ -86,7 +86,7 @@
 | _**Pre-Condition**_ | User is viewing a record that has an attached geolocation. |
 | _**Basic Flow**_ | 1. System opens a map up, pinpointing the geolocation of the record. |
 | _**Alternative Flow**_ | N/A |
-| _**Exception Flow**_ | A. System is unable to load photos due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load geolocation. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity <br/> 1B. System is unable to load geolocation due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Unable to load photos due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.3 Go back to 1 |
+| _**Exception Flow**_ | 1. System is unable to load photos due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load geolocation. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity <br/> 1B. System is unable to load geolocation due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Unable to load photos due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.3 Go back to 1 |
 | _**Post-Condition**_ | On success, the map opens up showing the single geolocation|
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
@@ -111,7 +111,7 @@
 | _**Pre-Condition**_ | N/A |
 | _**Basic Flow**_ | 1. System takes user to a map which will show records at their respective geolocation with a circle. The circle will have a number inside representing the number of records at the location. |
 | _**Alternative Flow**_ | N/A |
-| _**Exception Flow**_ | A. System is unable to load map due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load map. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity <br/> 1B. System is unable to load map due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Unable to load map due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.3 Go back to 1 |
+| _**Exception Flow**_ | 1. System is unable to load map due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load map. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity <br/> 1B. System is unable to load map due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Unable to load map due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.3 Go back to 1 |
 | _**Post-Condition**_ | On success, a map will open which will show all the records that have a geolocation attached to them. |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
