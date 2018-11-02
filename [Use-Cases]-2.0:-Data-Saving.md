@@ -37,7 +37,7 @@
 | _**Pre-Condition**_ | N/A |
 | _**Basic Flow**_ | 1. System checks local cache for data that hasn't been uploaded <br/>2.  System uploads new data and clears local cache <br/>3. System checks cloud for missing data in local storage <br/> 4. System downloads missing data, if any. |
 | _**Alternative Flow**_ | 1. No discrepancy between cloud and local storage <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System does not sync the data. |
-| _**Exception Flow**_ | 2. System fails to upload new data <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message "Unable to upload new data. Please make sure you have an active Internet connection and try again." </br> &nbsp;&nbsp;&nbsp;&nbsp; 2.3 System returns to previous activity <br/> 3. System cannot connect to the cloud <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System displays message "Unable to access cloud data. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.2 System returns to previous activity |
+| _**Exception Flow**_ | 2. System fails to upload new data <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message "Unable to upload new data. Please make sure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.3 System returns to previous activity <br/> 3. System cannot connect to the cloud <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System displays message "Unable to access cloud data. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.2 System returns to previous activity |
 | _**Post-Condition**_ | On success, user data on their local device is the same as the data on the cloud. |
 | _**Qualities**_ | Syncing data will run without long delays, four seconds or less, for the user. |
 | _**Contraints**_ | N/A |
