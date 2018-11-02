@@ -3,8 +3,8 @@
 Requirements Specification:
 - [X] No explicit mapping between user stories and use cases evident
    - Discussed and showed TA that it can be found in the Release Planning. 
-- [ ] No need for Data Saving use cases. 
-   - Currently we disagree about deleting them. We will contact the TA or professor to discuss. 
+- [X] The Data Saving use cases. 
+   - Currently we disagree about deleting them. We will contact the TA or professor to discuss by Saturday. 
 - [X] Lacking exceptions considering loading data.
    - Use cases that require loading need to have exceptions where the loading process fails.
 - [X] User can now choose between setting a date, or leaving it blank for the current date/time.
