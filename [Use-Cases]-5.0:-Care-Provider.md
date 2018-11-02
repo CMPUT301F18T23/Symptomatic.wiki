@@ -34,8 +34,8 @@
 | _**Actor**_ | Care Provider |
 | _**Pre-Condition**_ | Care provider wants to see a list of patients they are assigned to |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their patients <br/> 2. The system takes user to a different page that presents the list of their patients |
-| _**Alternative Flow**_ |  2. If the user has not added any patients <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying ‘Empty Patient List’ |
-| _**Exception Flow**_ | N/A |
+| _**Alternative Flow**_ |  2A. If the user has not added any patients <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays message saying ‘Empty Patient List’ |
+| _**Exception Flow**_ | 2B. System is unable to load list of patients <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying 'Unable to load patients. Please make sure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity  |
 | _**Post-Condition**_ | On success, the list of their patients is displayed |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
