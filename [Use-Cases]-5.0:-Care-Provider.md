@@ -58,8 +58,8 @@
 | _**Actor**_ | Care Provider  |
 | _**Pre-Condition**_ | Care provider has assigned patients  |
 | _**Basic Flow**_ | 1. System prompts user if they want to see patient problems <br/> 2. System takes user to different activity where the problems of their assigned patients are displayed |
-| _**Alternative Flow**_ |  2. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying ‘Empty List’ |
-| _**Exception Flow**_ | N/A |
+| _**Alternative Flow**_ |  2A. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays message saying ‘Empty List’ |
+| _**Exception Flow**_ | 2B. System is unable to load list of problems <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying 'Unable to load patient's problems. Please make sure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity |
 | _**Post-Condition**_ | On success, user can see the problems of the patients they are assigned to |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
