@@ -35,7 +35,7 @@
 | _**Pre-Condition**_ | Patient wants to view their past problems |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their problems <br/> 2. The system takes the user to a different activity that presents the list of their problems |
 | _**Alternative Flow**_ | 2. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying ‘Empty List’ |
-| _**Exception Flow**_ | N/A |
+| _**Exception Flow**_ | 2. System cannot load the list of their problems <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying ‘Error in loading problems list. Please try again later.’<br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.2 System returns to previous activity |
 | _**Post-Condition**_ | On success, the patient can view the list of their problems and its associated information including their title, date, and a number of records. |
 | _**Qualities**_ | The list should be scrollable, ordered and neat |
 | _**Contraints**_ | Each problem listed needs a title, start date and number of records |
