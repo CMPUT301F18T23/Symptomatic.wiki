@@ -33,10 +33,10 @@
 | _**Trigger**_ | User selects the 'View Photos' button within a record. |
 | _**Actor**_ | Patient, Care Provider |
 | _**Pre-Condition**_ | User has already selected the record of a problem of which they want to view the photos of. |
-| _**Basic Flow**_ | 1. UI displays all photos sorted by type (record photo, body location photo, etc) <br/> 2. User can click on an image to enlarge it. <br/> 3. User exits to previous activity when done viewing. |
+| _**Basic Flow**_ | 1. System displays all photos sorted by type (record photo, body location photo, etc) <br/> 2. User can click on an image to enlarge it. <br/> 3. User exits to previous activity when done viewing. |
 | _**Alternative Flow**_ | 1. User doesn't want to view photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 User exits to previous activity. |
 | _**Exception Flow**_ | N/A |
-| _**Post-Condition**_ | On success, UI shows all photos associated with a record|
+| _**Post-Condition**_ | On success, system shows all photos associated with a record|
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
 | _**Includes**_ | ViewRecordsOfProblem, Login |
@@ -59,8 +59,8 @@
 | _**Trigger**_ | User selects the 'Slideshow Mode' option. |
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | User knows which photo records they want to view. |
-| _**Basic Flow**_ | 1. UI takes user to a different page, displaying the first photo of the problem <br/> 2. User can scroll through the photos, record by record. |
-| _**Alternative Flow**_ | 1. No photos associated with a problem <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 UI displays message saying "No Photos" <br/> 2. Only one photo record exists or end of photos reached. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 UI displays message saying "No other photos to view". |
+| _**Basic Flow**_ | 1. System takes user to a different page, displaying the first photo of the problem <br/> 2. User can scroll through the photos, record by record. |
+| _**Alternative Flow**_ | 1. No photos associated with a problem <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System displays message saying "No Photos" <br/> 2. Only one photo record exists or end of photos reached. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying "No other photos to view". |
 | _**Exception Flow**_ | N/A |
 | _**Post-Condition**_ | On success, the photo records of a given problem are able to be viewed as a slideshow. |
 | _**Qualities**_ | N/A |
@@ -84,7 +84,7 @@
 | _**Trigger**_ | User selects the 'View Geolocation' option within a record. |
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | User is viewing a record that has an attached geolocation. |
-| _**Basic Flow**_ | 1. UI opens a map up, pinpointing the geolocation of the record. |
+| _**Basic Flow**_ | 1. System opens a map up, pinpointing the geolocation of the record. |
 | _**Alternative Flow**_ | N/A |
 | _**Exception Flow**_ | N/A |
 | _**Post-Condition**_ | On success, the map opens up showing the single geolocation|
@@ -109,7 +109,7 @@
 | _**Trigger**_ | User presses the 'View map' option. |
 | _**Actor**_ | Patient, Care Provider |
 | _**Pre-Condition**_ | N/A |
-| _**Basic Flow**_ | 1. UI takes user to a map which will show records at their respective geolocation with a circle. The circle will have a number inside representing the number of records at the location. |
+| _**Basic Flow**_ | 1. System takes user to a map which will show records at their respective geolocation with a circle. The circle will have a number inside representing the number of records at the location. |
 | _**Alternative Flow**_ | N/A |
 | _**Exception Flow**_ | N/A |
 | _**Post-Condition**_ | On success, a map will open which will show all the records that have a geolocation attached to them. |
