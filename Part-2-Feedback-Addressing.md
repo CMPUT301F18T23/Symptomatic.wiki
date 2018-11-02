@@ -13,7 +13,11 @@ Requirements Specification:
 
 ***
 User Interface Mockup & Storyboard:
-
+- [X] It's not clear to me from the storyboard how users get to the contact page for a profile
+   - Added a 'Contact Page' sheet to the storyboard to solve this discrepancy
+- [X] It looks like the static storyboard is missing a few of the transitions from the record details page
+(to the geolocation, body location photo pages, specifically)
+   - Added both a geolocation and body location addition sheet to the 'Add Record' storyboard as well as the 'Edit Record' storyboard to solve this discrepancy
 
 ***
 Release Planning:
