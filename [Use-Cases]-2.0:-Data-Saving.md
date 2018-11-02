@@ -10,7 +10,7 @@
 | _**Pre-Condition**_ | N/A |
 | _**Basic Flow**_ | 1. User makes a change to any record, problem or contact information <br/>2.  System saves changes to local cache <br/>3. System checks if user is online, and if so, syncs the cache with the database |
 | _**Alternative Flow**_ | 1. User made no changes <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 No changes saved |
-| _**Exception Flow**_ | N/A |
+| _**Exception Flow**_ | 2. System is unable to save change to local cache <br/> 2.2 System displays message saying "Save unable to be made at this time. Please try again later" <br/> 2.3 System returns to previous activity |
 | _**Post-Condition**_ | All changes saved locally, and online if connection exists |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
