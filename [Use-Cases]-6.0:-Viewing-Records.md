@@ -35,7 +35,7 @@
 | _**Pre-Condition**_ | User has already selected the record of a problem of which they want to view the photos of. |
 | _**Basic Flow**_ | 1. System displays all photos sorted by type (record photo, body location photo, etc) <br/> 2. User can click on an image to enlarge it. <br/> 3. User exits to previous activity when done viewing. |
 | _**Alternative Flow**_ | 1. User doesn't want to view photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 User exits to previous activity. |
-| _**Exception Flow**_ | N/A |
+| _**Exception Flow**_ | 1A. System is unable to load photos due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load photos. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity </br> 1B. System is unable to load photos due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Unable to load photos due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1C.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1C.3 Go back to 1 |
 | _**Post-Condition**_ | On success, system shows all photos associated with a record|
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
