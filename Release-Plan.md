@@ -46,12 +46,12 @@ Delegation of tasks:
 - Helen:
   - Photo functionality such as making photos consistent and adding photos to records. 
 - Ahzam:
+  - User problems functionality
   - Care provider functionality 
 - Aaron:
   - Server connectivity (saving and syncing data)
   - Adding body location to records 
 - Amy: 
-  - User problems functionality
   -  Photo functionality such as making photos consistent and adding photos to records. 
 
 
