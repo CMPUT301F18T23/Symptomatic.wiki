@@ -67,7 +67,7 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [ ] US 03.01.01
   - [ ] US 03.01.03
 - [ ] AddProblem--Amy
-  - [ ] US 01.01.01
+  - [X] US 01.01.01
   - [ ] US 01.01.02
   - [ ] US 01.01.03
 - [ ] ViewProblemList--Amy
