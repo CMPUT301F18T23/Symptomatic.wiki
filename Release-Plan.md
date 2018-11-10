@@ -71,8 +71,8 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 01.01.01
   - [X] US 01.01.02
   - [X] US 01.01.03
-- [ ] ViewProblemList--Amy
-  - [ ] US 01.02.01 
+- [X] ViewProblemList--Amy
+  - [X] US 01.02.01 
 - [ ] PatientAddsRecord--Nick
   - [ ] US 01.05.01
   - [ ] US 02.02.01
