@@ -167,12 +167,12 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment--Aaron
   - [ ] US 07.01.01
-- [ ] EditContactInfo--Aaron
+- [ ] EditContactInfo--Nick
   - [ ] US 03.02.01
-- [ ] EditProblem--Aaron
-  - [ ] US 01.03.01
-- [ ] DeleteProblem--Aaron
-  - [ ] US 01.04.01
+- [X] EditProblem--Nick
+  - [X] US 01.03.01
+- [X] DeleteProblem--Aaron
+  - [X] US 01.04.01
 - [ ] SlideShowMode--Ryan
   - [ ] US 02.10.01
 - [ ] Integration testing--Entire group 
