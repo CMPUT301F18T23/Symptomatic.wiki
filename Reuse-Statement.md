@@ -23,6 +23,27 @@ https://www.youtube.com/watch?v=hwe1abDO2Ag, Apr 6, 2017, Retrieved Nov 16, 2018
 
 Note: The above code was referenced in order to create a date dialog box.
 
+Eric Leschinski, Android : Fill Spinner From Java Code Programmatically
+https://stackoverflow.com/questions/11920754/android-fill-spinner-from-java-code-programmatically, Nov 2, 2014, Retrieved Nov 15, 2018. 
+
+Note: The above code was referenced in order to populate a spinner with problems.
+
+adam83, ListView with Add and Delete Buttons in each Row in android
+https://stackoverflow.com/questions/17525886/listview-with-add-and-delete-buttons-in-each-row-in-android, Apr 11, 2014, Retrieved Nov 13, 2018.
+
+Note: The above code was used to create a custom listView adapter with buttons. 
+
+Vishwesh Jainkuniya, How to set only one RadioButton Can be selected at the time in RadioGroup
+https://stackoverflow.com/questions/37313559/how-to-set-only-one-radiobutton-can-be-selected-at-the-time-in-radiogroup, May 19, 2016. Retrieved Nov 16, 2018. 
+
+Note: The above code was used to create radio buttons for selecting role on account creation. 
+
+Add and handle actions
+https://developer.android.com/training/appbar/actions, April 17, 2018, Retrieved Nov 17, 2018. 
+
+Note: The web page above was referenced in creating a custom toolbar.
+Note: This document is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0)
+
 
 
 
