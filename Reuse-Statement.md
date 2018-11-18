@@ -41,8 +41,7 @@ Note: The above code was used to create radio buttons for selecting role on acco
 Add and handle actions
 https://developer.android.com/training/appbar/actions, April 17, 2018, Retrieved Nov 17, 2018. 
 
-Note: The web page above was referenced in creating a custom toolbar.
-Note: This document is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0)
+Note: The web page above was referenced in creating a custom toolbar. The code in this webpage is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0).
 
 
 
