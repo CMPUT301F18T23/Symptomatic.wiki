@@ -43,6 +43,10 @@ https://developer.android.com/training/appbar/actions, April 17, 2018, Retrieved
 
 Note: The web page above was referenced in creating a custom toolbar. The code in this webpage is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0).
 
+Master, How to pass an object from one activity to another on Android
+https://stackoverflow.com/questions/2736389/how-to-pass-an-object-from-one-activity-to-another-on-android, May 26, 2018, Retrieved Nov 19, 2018. 
+
+Note: The code above was referenced in passing an object between activities. 
 
 
 
