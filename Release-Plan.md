@@ -88,8 +88,8 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 - [X] CheckConnectivity--Ryan & Aaron
 - [ ] MakePhotoConsistent--Amy & Helen
   - [ ] US 02.09.01
-- [ ] AddPhotoToRecord--Amy & Helen
-  - [ ] US 09.03.01
+- [X] AddPhotoToRecord--Amy & Helen
+  - [X] US 09.03.01
 - [ ] ViewPhotos--Amy & Helen
   - [ ] 09.02.01
 - [ ] ViewRecordsOfProblems--Nick
