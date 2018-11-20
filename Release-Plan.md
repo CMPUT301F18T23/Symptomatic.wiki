@@ -145,6 +145,11 @@ Delegation of tasks:
 
 Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
+- [ ] PatientAddsRecord--Nick & Amy & Helen
+  - [ ] US 02.04.01
+  - [ ] US 09.01.01
+  - [ ] US 09.01.02
+
 - [ ] MakePhotoConsistent--Amy & Helen
   - [ ] US 02.09.01
 - [ ] ViewPhotos--Amy & Helen
