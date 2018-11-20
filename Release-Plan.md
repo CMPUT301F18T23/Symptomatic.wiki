@@ -80,12 +80,10 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 - [ ] PatientAddsRecord--Nick & Amy & Helen
   - [X] US 01.05.01
   - [X] US 02.02.01
-  - [ ] US 02.04.01
   - [X] US 02.05.01
   - [X] US 02.06.01
   - [X] US 02.08.01
-  - [ ] US 09.01.01
-  - [ ] US 09.01.02
+  - [X] US 09.01.02
 - [X] SaveDate--Ryan & Aaron
 - [X] SyncData--Ryan & Aaron
   - [X] US 08.01.01
@@ -147,7 +145,6 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 
 - [ ] PatientAddsRecord--Nick & Amy & Helen
   - [ ] US 02.04.01
-  - [ ] US 09.01.01
   - [ ] US 09.01.02
 
 - [ ] MakePhotoConsistent--Amy & Helen
