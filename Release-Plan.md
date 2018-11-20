@@ -62,18 +62,18 @@ Delegation of tasks:
 
 Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
-- [ ] Login--Nick
-- [ ] CreateAccount--Nick
-  - [ ] US 03.01.01
-  - [ ] US 03.01.01
-  - [ ] US 03.01.03
+- [X] Login--Ryan & Nick
+- [X] CreateAccount--Ryan & Nick
+  - [X] US 03.01.01
+  - [X] US 03.01.02
+  - [X] US 03.01.03
 - [X] AddProblem--Nick
   - [X] US 01.01.01
   - [X] US 01.01.02
   - [X] US 01.01.03
 - [X] ViewProblemList--Amy
   - [X] US 01.02.01 
-- [ ] PatientAddsRecord--Nick
+- [ ] PatientAddsRecord--Nick & Amy & Helen
   - [ ] US 01.05.01
   - [ ] US 02.02.01
   - [ ] US 02.04.01
@@ -82,10 +82,10 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [ ] US 02.08.01
   - [ ] US 09.01.01
   - [ ] US 09.01.02
-- [ ] SaveDate--Ryan & Aaron
-- [ ] SyncData--Ryan & Aaron
-  - [ ] US 08.01.01
-- [ ] CheckConnectivity--Ryan & Aaron
+- [X] SaveDate--Ryan & Aaron
+- [X] SyncData--Ryan & Aaron
+  - [X] US 08.01.01
+- [X] CheckConnectivity--Ryan & Aaron
 - [ ] MakePhotoConsistent--Amy & Helen
   - [ ] US 02.09.01
 - [ ] AddPhotoToRecord--Amy & Helen
