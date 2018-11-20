@@ -52,4 +52,21 @@ https://codelabs.developers.google.com/codelabs/android-training-clickable-image
 
 Note: The code above was referenced to create clickable images. 
 
+How to Get Image from Gallery or Camera on Android
+https://en.proft.me/2017/07/1/how-get-image-gallery-or-camera-android/, Retrieved Nov 19, 2018. 
+
+Note: The code above was used to get photos from gallery and camera in the add Record.
+
+How to convert Image bitmap to byte array
+https://stackoverflow.com/questions/4989182/converting-java-bitmap-to-byte-array, Retrieved Nov 19, 2018.
+
+Note: The code above was used to converted images added through add record to a bitmap or byte array.   
+
+How to compress image down to a specific size
+https://stackoverflow.com/questions/51919925/compress-bitmap-to-a-specific-byte-size-in-android, Retrieved Nov 19, 2018.
+
+Note: The code above was used to compress the record images to 65536 bytes. 
+
+
+
 
