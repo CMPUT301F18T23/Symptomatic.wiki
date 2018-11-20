@@ -52,7 +52,7 @@ https://codelabs.developers.google.com/codelabs/android-training-clickable-image
 
 Note: The code above was referenced to create clickable images. 
 
-How to Get Image from Gallery or Camera on Android
+How to Get Image from Gallery or Camera on Android <br/>
 https://en.proft.me/2017/07/1/how-get-image-gallery-or-camera-android/, Retrieved Nov 19, 2018. 
 
 Note: The code above was used to get photos from gallery and camera in the add Record.
