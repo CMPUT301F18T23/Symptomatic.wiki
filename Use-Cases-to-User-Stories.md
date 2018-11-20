@@ -88,8 +88,10 @@ Explicit mapping of use cases to User Stories.
 
 6.4 ViewGeolocation
   - US 10.02.01
+
 6.5 ViewMap
   - US 10.03.01
+
 7.1 PatientSearchesRecordsOrProblems
   - US 04.01.01
   - US 04.02.01
