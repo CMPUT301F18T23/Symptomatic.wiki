@@ -71,15 +71,15 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 01.01.01
   - [X] US 01.01.02
   - [X] US 01.01.03
-- [X] ViewProblemList--Amy
+- [X] ViewProblemList--Nick
   - [X] US 01.02.01 
 - [ ] PatientAddsRecord--Nick & Amy & Helen
-  - [ ] US 01.05.01
-  - [ ] US 02.02.01
+  - [X] US 01.05.01
+  - [X] US 02.02.01
   - [ ] US 02.04.01
-  - [ ] US 02.05.01
-  - [ ] US 02.06.01
-  - [ ] US 02.08.01
+  - [X] US 02.05.01
+  - [X] US 02.06.01
+  - [X] US 02.08.01
   - [ ] US 09.01.01
   - [ ] US 09.01.02
 - [X] SaveDate--Ryan & Aaron
@@ -94,12 +94,12 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [ ] 09.02.01
 - [ ] ViewRecordsOfProblems--Nick
   - [ ] US 02.01.01
-- [ ] ViewPatients--Ahzam
-  - [ ] US 06.01.01
-  - [ ] US 07.01.01
-- [ ] AddPatient--Ahzam
-  - [ ] US 07.01.01
-- [ ] ViewPatientProblems--Ahzam
+- [X] ViewPatients--Ahzam
+  - [X] US 06.01.01
+  - [X] US 07.01.01
+- [X] AddPatient--Ahzam
+  - [X] US 07.01.01
+- [X] ViewPatientProblems--Ahzam
 - [ ] AddBodyLocationToRecord--Ryan & Aaron 
   - [ ] US 11.01.01
   - [ ] US 11.02.01
