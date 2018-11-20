@@ -48,5 +48,8 @@ https://stackoverflow.com/questions/2736389/how-to-pass-an-object-from-one-activ
 
 Note: The code above was referenced in passing an object between activities. 
 
+https://codelabs.developers.google.com/codelabs/android-training-clickable-images/index.html?index=..%2F..%2Fadfv2#0
+
+Note: The code above was referenced to create clickable images. 
 
 
