@@ -110,11 +110,14 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 
 
 Deliverables/Goals: 
+- We must get elasticSearch working early and all database code converted to elasticSearch. 
+- Incomplete tasks have been pushed forward from project part 4.
 - Finish any possible underlying issues from project part 4.
-- Finish geolocation functionality if not yet complete. 
+- Finish photo functionality. 
+- Finish geolocation functionality.
 - Finish  Search functions. 
 - Finish small tasks that were not key to project part 4 functionality.
-  - Such as editing/deleting problems.
+  - Such as caregiver commenting on patient record. 
 - Prepare product promotional view. 
 - Prepare product demonstration. 
 - If all is completed, work on "Wow Factor" functions.
