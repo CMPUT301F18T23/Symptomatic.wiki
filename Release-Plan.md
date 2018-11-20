@@ -71,6 +71,10 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 01.01.01
   - [X] US 01.01.02
   - [X] US 01.01.03
+- [X] EditProblem--Nick
+  - [X] US 01.03.01
+- [X] DeleteProblem--Nick
+  - [X] US 01.04.01
 - [X] ViewProblemList--Nick
   - [X] US 01.02.01 
 - [ ] PatientAddsRecord--Nick & Amy & Helen
@@ -86,28 +90,19 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 - [X] SyncData--Ryan & Aaron
   - [X] US 08.01.01
 - [X] CheckConnectivity--Ryan & Aaron
-- [ ] MakePhotoConsistent--Amy & Helen
-  - [ ] US 02.09.01
 - [X] AddPhotoToRecord--Amy & Helen
   - [X] US 09.03.01
-- [ ] ViewPhotos--Amy & Helen
-  - [ ] 09.02.01
-- [ ] ViewRecordsOfProblems--Nick
-  - [ ] US 02.01.01
+- [X] ViewRecordsOfProblems--Nick
+  - [X] US 02.01.01
 - [X] ViewPatients--Ahzam
   - [X] US 06.01.01
   - [X] US 07.01.01
 - [X] AddPatient--Ahzam
   - [X] US 07.01.01
 - [X] ViewPatientProblems--Ahzam
-- [ ] AddBodyLocationToRecord--Ryan & Aaron 
-  - [ ] US 11.01.01
-  - [ ] US 11.02.01
-  - [ ] US 11.03.01
-  - [ ] US 11.04.01
-- [ ] Integration testing--Entire group 
+- [X] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
-- [ ] Functional testing--Entire group 
+- [X] Functional testing--Entire group 
   - This will be a continuous process throughout the development. 
 
 
@@ -150,6 +145,15 @@ Delegation of tasks:
 
 Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
+- [ ] MakePhotoConsistent--Amy & Helen
+  - [ ] US 02.09.01
+- [ ] ViewPhotos--Amy & Helen
+  - [ ] 09.02.01
+- [ ] AddBodyLocationToRecord--Ryan & Aaron 
+  - [ ] US 11.01.01
+  - [ ] US 11.02.01
+  - [ ] US 11.03.01
+  - [ ] US 11.04.01
 - [ ] AddGeolocationToRecord--Nick & Ahzam
   - [ ] US 02.03.01
 - [ ] ViewGeolocation--Nick & Ahzam
