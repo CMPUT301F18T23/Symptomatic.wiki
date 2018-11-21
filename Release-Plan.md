@@ -166,19 +166,19 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [ ] US 10.02.01
 - [ ] ViewMap--Nick & Ahzam
   - [ ] US 10.03.01
-- [ ] SearchByKeyword--Helen & Amy
+- [ ] SearchByKeyword--Ryan & Aaron
   - [ ] US 04.01.01
-- [ ] SearchByGeoLocation--Helen & Amy
+- [ ] SearchByGeoLocation--Ryan & Aaron
   - [ ] US 04.02.01
-- [ ] SearchByBodyLocation--Helen & Amy
+- [ ] SearchByBodyLocation--Ryan & Aaron
   - [ ] US 04.02.01
-- [ ] ViewProfile--Ryan
+- [ ] ViewProfile--Nick & Ahzam
   - [ ] US 03.03.01
-- [ ] CareProviderAddsComment--Aaron
+- [ ] CareProviderAddsComment--Ahzam
   - [ ] US 07.01.01
 - [ ] EditContactInfo--Nick
   - [ ] US 03.02.01
-- [ ] SlideShowMode--Ryan
+- [ ] SlideShowMode--Amy & Helen
   - [ ] US 02.10.01
 - [ ] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
