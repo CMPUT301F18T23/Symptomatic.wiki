@@ -70,6 +70,7 @@ https://stackoverflow.com/questions/51919925/compress-bitmap-to-a-specific-byte-
 
 Note: The code above was used to compress the record images to 65536 bytes. 
 
-
+How to generate a QR code using 'Zxing':
+https://medium.com/@aanandshekharroy/generate-barcode-in-android-app-using-zxing-64c076a5d83a, Retrieved Nov 23, 2018.
 
 
