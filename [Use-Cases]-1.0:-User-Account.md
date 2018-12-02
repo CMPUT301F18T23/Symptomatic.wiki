@@ -56,11 +56,11 @@
 | _Use Case_ | EditContactInfo |
 | --- | --- |
 | _**Brief Description**_ | The user wants to edit their contact information |
-| _**Trigger**_ | Use presses the ‘Edit’ button |
+| _**Trigger**_ | User presses the menu on the top right corner and presses the ‘Edit Account’ option|
 | _**Actor**_ | Patient, Care Provider |
 | _**Pre-Condition**_ | The user knows their new contact information |
-| _**Basic Flow**_ | 1. The system prompts the user if they want to edit their contact information <br/> 2. The system takes the user to a different page with filled inputs <br/> 3. The user can edit their e-mail <br/> 4. The user can edit their phone number <br/> 5. User saves edits |
-| _**Alternative Flow**_ | 2. If the user does not make any changes <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 Exit to the previous activity |
+| _**Basic Flow**_ | 1. The system takes the user to a different page displaying the current contact information <br/> 2. The user selects the 'Edit Info' button <br/> 3. The user can edit their e-mail <br/> 4. The user can edit their phone number <br/> 5. User saves edits |
+| _**Alternative Flow**_ | 2. If the user does not want to make any changes <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User selects the 'Close' button to return to the home activity |
 | _**Exception Flow**_ |  3. User does not enter an e-mail that ends with @__.com <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and prompts user to enter an email with the correct format <br/> 4. User does not enter correct phone number format <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System throws exception and prompts user to enter a phone number with the correct format <br/> 5. User presses back without saving edits <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1 System confirms exit with unsaved data |
 | _**Post-Condition**_ | On success, the edit has been made and has been updated on the user’s profile. |
 | _**Qualities**_ | Should assist user with proper data entry, such as only allowing numbers for phone number input |
