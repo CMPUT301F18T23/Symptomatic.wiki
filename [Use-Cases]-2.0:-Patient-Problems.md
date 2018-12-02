@@ -1,4 +1,4 @@
-## 3.1 AddProblem
+## 2.1 AddProblem
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -22,7 +22,7 @@
 
 </details>
 
-## 3.2 ViewProblemList
+## 2.2 ViewProblemList
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -47,7 +47,7 @@
 
 </details>
 
-## 3.3 EditProblem
+## 2.3 EditProblem
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -71,7 +71,7 @@
 
 </details>
 
-## 3.4 DeleteProblem
+## 2.4 DeleteProblem
 
 <details>
 <summary>Click here to expand. </summary> 
