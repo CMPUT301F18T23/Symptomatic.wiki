@@ -5,12 +5,12 @@
 
 | _Use Case_ | Login |
 | --- | --- |
-| _**Brief Description**_ | User can login with their unique UserID to their account |
-| _**Trigger**_ | User presses the ‘Login’ button on application launch |
+| _**Brief Description**_ | User can login with their unique UserID to their account or their QR code |
+| _**Trigger**_ | User presses the ‘Login’ button or 'Use QR to Login' on application launch |
 | _**Actor**_ | Patient, Care Provider |
-| _**Pre-Condition**_ | User knows their unique UserID |
+| _**Pre-Condition**_ | User knows their unique UserID or has their QR code to scan |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to login <br/>2. User enters unique UserID <br/>3. User submits |
-| _**Alternative Flow**_ | 2. If the user does not have an account <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User selects the ‘Create Account’ button |
+| _**Alternative Flow**_ | 2A. If the user does not have an account <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User selects the ‘Create Account’ button <br/> 2B. If the user uses their QR code to login to their account <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 User scans their QR code 2B.2 The system automatically signs the user in|
 | _**Exception Flow**_ | 3. User enters invalid UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System displays message saying “You entered a   non-existing UserID” |
 | _**Post-Condition**_ | On success, user logins to their account |
 | _**Qualities**_ | N/A |
