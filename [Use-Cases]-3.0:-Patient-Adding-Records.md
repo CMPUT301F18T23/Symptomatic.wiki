@@ -4,16 +4,16 @@
 
 | _Use Case_ | PatientAddRecord|
 | --- | --- |
-| _**Brief Description**_ | Patient adds a record to one of their problems. |
+| _**Brief Description**_ | Patient adds a record to one of their problems, offline or online |
 | _**Trigger**_ | Patient chooses the "Add Record" option. |
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | Patient knows which problem they want to add a record to. |
 | _**Basic Flow**_ | 1. System takes user to a different pages with input blanks <br/>2. User adds a title  <br/>3. User can add: <br/> &nbsp;&nbsp;&nbsp; - A timestamp <br/> &nbsp;&nbsp;&nbsp; - A comment <br/> &nbsp;&nbsp;&nbsp;- A Geolocation <br/> &nbsp;&nbsp;&nbsp;- A body-location <br/> &nbsp;&nbsp;&nbsp;- Photos from gallery or camera (up to 10) <br/> 4. User saves the record. |
 | _**Alternative Flow**_ | 1. User doesn't fill out any blanks <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System prompts user to enter at least a title. |
-| _**Exception Flow**_ | 5A. User has more than 2 body-location pictures. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5A.1 System throws exception and does not allow user to add a photo, displaying message: "No more than 2 photos allowed". <br/> <br/> 5B. The user does not indicate front and back body-location photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5B.1 System throws an exception and prompts the user to specify front and back body location photos. <br/> <br/> 8. The user presses back without saving the record. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 8.1 System confirms that the user wants to exit without saving. |
+| _**Exception Flow**_ | 8. The user presses back without saving the record. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 8.1 System confirms that the user wants to exit without saving. |
 | _**Post-Condition**_ | On success, the record has been added to the selected problem and updated in the problem’s list. |
 | _**Qualities**_ | Syncing data will run without long delays, four seconds or less, for the user. |
-| _**Contraints**_ | N/A |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | AddPhotoToRecord, AddFrontBodyLocationToRecord, AddBackBodyLocationToRecord|
 | _**Related Artifacts**_ | ViewProblemList|
@@ -29,13 +29,13 @@
 
 | _Use Case_ | AddPhotoToRecord|
 | --- | --- |
-| _**Brief Description**_ | Patient adds a photo to their record |
-| _**Trigger**_ | Patient chooses the "Add photo" option when creating or editing a record.|
+| _**Brief Description**_ | Patient adds a photo(s) to their record |
+| _**Trigger**_ | Patient chooses either the 'Add Saved Photo' or 'Take New Photo' option|
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | Patient knows which photos they want to take |
-| _**Basic Flow**_ | 1. System opens camera view <br/>2. User takes photo  <br/>3. System saves photo <br/> 4. System adds photo to the record. <br/> 5. User exits camera view when finished taking photos |
-| _**Alternative Flow**_ | 4. User takes more than one photo <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 go to 5 & 6 <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.2 go to 4 |
-| _**Exception Flow**_ | 4A. User takes more than 10 photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.1 System throws exception and warns user of photo limit. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.2 System ignores all photos after 10th photo. <br/><br/>  4B User's photos are bigger than 65536 bytes each. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4B.1 Photos compressed by system until requirement met. <br/> |
+| _**Basic Flow**_ | 1. System opens camera view <br/>2. User takes photo  <br/>3. System saves photo and displays above 'Save Record' button in vertical list <br/> 4. System adds photo to the record. <br/> 5. User exits camera view <br/> 6. User can delete taken photo |
+| _**Alternative Flow**_ | 4. If user takes more than one photo <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 go to 2 |
+| _**Exception Flow**_ | 4A. User takes more than 10 photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.1 System throws exception and displays message 'Max. 10 photos allowed." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.2 System ignores all photos after 10th photo. <br/><br/>  4B. User's photos are bigger than 65536 bytes each. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4B.1 Photos compressed by system until requirement met. <br/> |
 | _**Post-Condition**_ | On success, photos taken by the user are added to the record |
 | _**Qualities**_ | Camera should be able to take and process an image in less than one second. |
 | _**Contraints**_ | N/A |
