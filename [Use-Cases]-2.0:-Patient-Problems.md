@@ -82,7 +82,7 @@
 | _**Trigger**_ | Chooses the ‘Delete Problem’ option |
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | The patient knows which problem they want to delete |
-| _**Basic Flow**_ | 1. The system prompts the user if they want to delete the selected problem <br/> 2. The user confirms that they want to delete <br/> 3. The system deletes all records for the problem <br/> 4. The system deletes the problem |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to delete the selected problem <br/> 2. The user confirms that they want to delete <br/> 3. The system deletes the problem |
 | _**Alternative Flow**_ | 1. If the user does not want to delete the selected problem <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 User disconfirms that they want to delete and system exits |
 | _**Exception Flow**_ | N/A |
 | _**Post-Condition**_ | On success, the delete has been made and has been updated in the problem’s list.  |
