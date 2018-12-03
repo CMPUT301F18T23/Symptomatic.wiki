@@ -98,7 +98,7 @@
 
 </details>
 
-## 1.4 Viewing QR Code
+## 1.5 Viewing QR Code
 
 <details>
 <summary>Click here to expand. </summary> 
