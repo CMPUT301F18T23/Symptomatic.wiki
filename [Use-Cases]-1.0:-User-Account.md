@@ -36,7 +36,7 @@
 | _**Basic Flow**_ | 1. The system prompts the user if they want to create an account <br/> 2. The system takes the user to a different page with input blanks <br/> 3. User enters unique UserID <br/> 4. User enters e-mail <br/> 5. The user enters phone number <br/> 6. User selects whether they are a patient or a care provider with the default selection being a patient <br/> 7. User submits by pressing the 'Create Account' button |
 | _**Alternative Flow**_ | N/A |
 | _**Exception Flow**_ | 3A) If the user enters existing UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1A) System displays message saying “UserID already exists. Try again.” <br/> 3B) UserID exceeds 8 characters <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1B) System throws exception and prompts user to enter another UserID with less than 8 characters <br/> 4) User does not enter valid e-mail format that ends with @__.com <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1) System throws exception and prompts user to enter an email with the correct format <br/> 5) User doesn’t enter correct phone number format <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1) System throws exception and prompts user to enter a phone number with the correct format |
-| _**Post-Condition**_ |On success, the account has been made with their unique UserID and contact information is viewable from their profile. |
+| _**Post-Condition**_ |On success, the account has been made with their unique UserID\ and contact information |
 | _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
 | _**Constraints**_ | N/A |
 | _**Includes**_ | N/A |
