@@ -126,6 +126,21 @@ Note: The above video series by CodingWithMitch as used in map/geolocation imple
 Gianluca Segato, How to Use FontAwesome in an Android App
 https://code.tutsplus.com/tutorials/how-to-use-fontawesome-in-an-android-app--cms-24167, Sep 12, 2015. Retrieved Nov 30, 2018. 
 
+Francesco Azzola, Android ListView Custom Adapter and Layout, ImageView and Checkbox adapter
+https://www.survivingwithandroid.com/2012/10/android-listview-custom-adapter-and.html#android_listview_with_custom_layout_using_image_imageview, Retrieved Nov 26th, 2018
+
+Oleg Skidan, ListView inside ScrollView
+https://medium.com/@skidanolegs/listview-inside-scrollview-solve-the-problem-a06fdff2a4e0, Feb 5, 2016, Retrieved Nov 27th
+
+I Am Batman, How to save bitmap to Firebase 
+https://stackoverflow.com/questions/40885860/how-to-save-bitmap-to-firebase, Nov 30, 2016, Retrieved Dec 1, 2018
+
+Jon Skeet, Base 64 encode and decode example code
+https://stackoverflow.com/questions/7360403/base-64-encode-and-decode-example-code, Jan 3, 2017, Retrieved Dec 1, 2018
+
+Adarsh Binjola, Firestore update fails with IllegalArgumentException: Invalid data. Unsupported type
+https://stackoverflow.com/questions/48288288/firestore-update-fails-with-illegalargumentexception-invalid-data-unsupported/49056905 Jul 18, 2018, Retrieved Dec 2, 2018
+
 
 
 
