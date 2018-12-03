@@ -17,7 +17,7 @@
 | _**Constraints**_ | - Problems should have title and start-date as required fields. <br/> - The title input field allows a maximum of 30 characters to be entered by the user. <br/> - The description input field allows a maximum of 300 characters to be entered by the user. |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
-| _**Related Artifacts**_ | ViewProblemList |
+| _**Related Artifacts**_ | ViewProblemList, ViewFullProblem |
 | _**Notes**_ | N/A |
 
 </details>
@@ -90,7 +90,7 @@
 | _**Qualities**_ | Set the text fields to have a maximum number of characters to physically signal the user that they've reached the character limit |
 | _**Constraints**_ | - The title input field allows a maximum of 30 characters to be entered by the user and won't let the user to type further. <br/>
 - The description input field allows a maximum of 300 characters to be entered by the user and won't let the user type further. |
-| _**Includes**_ | N/A |
+| _**Includes**_ | AddProblem |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | ViewProblemList |
 | _**Notes**_ | N/A |
