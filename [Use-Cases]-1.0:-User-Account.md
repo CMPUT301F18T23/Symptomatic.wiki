@@ -79,7 +79,7 @@
 
 
 
-| _Use Case_ | View Profile |
+| _Use Case_ | ViewProfile |
 | --- | --- |
 | _**Brief Description**_ | The user can select a UserID and view that account’s profile with their corresponding contact information. |
 | _**Trigger**_ | User selects UserID |
@@ -97,3 +97,30 @@
 | _**Notes**_ | N/A |
 
 </details>
+
+## 1.4 Viewing QR Code
+
+<details>
+<summary>Click here to expand. </summary> 
+
+
+
+| _Use Case_ | ViewQRCode|
+| --- | --- |
+| _**Brief Description**_ | The user can view their unique QR code |
+| _**Trigger**_ | User selects 'View QR Code' |
+| _**Actor**_ | Patient, Care Provider |
+| _**Pre-Condition**_ | N/A  |
+| _**Basic Flow**_ |1. The system displays the unique QR code <br/> |
+| _**Alternative Flow**_ | 1A. If user wants to exit <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 User can select 'Return' to return to home page |
+| _**Exception Flow**_ | 1B. If there was an error generating the QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Error in generating QR code. Go back and try again."
+| _**Post-Condition**_ | On success, the user can see their unique QR code. |
+| _**Qualities**_ | N/A |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | N/A |
+| _**Notes**_ | N/A |
+
+</details>
+
