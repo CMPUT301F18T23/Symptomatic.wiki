@@ -1,4 +1,4 @@
-##  6.1 ViewRecordsOfProblem
+##  5.1 ViewRecordsOfProblem
 <details>
 <summary>Click here to expand.</summary>
 
@@ -23,7 +23,7 @@
 <br/>
 </details>
 
-##  6.2 ViewPhotos
+##  5.2 ViewPhotos
 <details>
 <summary>Click here to expand.</summary>
 
@@ -49,7 +49,7 @@
 </details>
 
 
-##  6.3 SlideshowMode
+##  5.3 SlideshowMode
 <details>
 <summary>Click here to expand.</summary>
 
@@ -74,7 +74,7 @@
 <br/>
 </details>
 
-##  6.4 ViewGeolocation
+##  5.4 ViewGeolocation
 <details>
 <summary>Click here to expand.</summary>
 
@@ -99,7 +99,7 @@
 <br/>
 </details>
 
-##  6.5 ViewMap
+##  5.5 ViewMap
 <details>
 <summary>Click here to expand.</summary>
 
