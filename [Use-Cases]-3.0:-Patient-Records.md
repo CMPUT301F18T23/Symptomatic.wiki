@@ -106,6 +106,7 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 
 | _Use Case_ | AddGeoLocationToRecord|
 | --- | --- |
+| _**User Story**_ |  |
 | _**Brief Description**_ | Patient adds a geo location to a record |
 | _**Trigger**_ | Patient chooses the "Show Map" option.|
 | _**Actor**_ | Patient |
