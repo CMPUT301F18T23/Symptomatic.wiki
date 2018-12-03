@@ -4,6 +4,7 @@
 
 | _Use Case_ | PatientAddRecord|
 | --- | --- |
+| _**User Story**_ | US 01.05.01, US 02.02.01, US 02.05.01, US 02.06.01, US 02.08.01, US 09.01.02, US 11.05.01, US 11.06.01, US 11.07.01, US 11.09.01 |
 | _**Brief Description**_ | Patient adds a record to one of their problems, offline or online |
 | _**Trigger**_ | Patient chooses the "Add Record" option. |
 | _**Actor**_ | Patient |
@@ -29,6 +30,7 @@
 
 | _Use Case_ | AddPhotoToRecord|
 | --- | --- |
+| _**User Story**_ | US 09.03.01 |
 | _**Brief Description**_ | Patient adds a photo(s) to their record |
 | _**Trigger**_ | Patient chooses either the 'Add Saved Photo' or 'Take New Photo' option|
 | _**Actor**_ | Patient |
@@ -55,6 +57,7 @@ _WOW Factor: Paper Doll Cut-Out of Front Body_
 
 | _Use Case_ | AddFrontBodyLocationToRecord|
 | --- | --- |
+| _**User Story**_ | US 11.01.01, US 11.02.01, US 11.04.01, US 11.05.01, US 11.06.01, US 11.07.01 |
 | _**Brief Description**_ | Patient adds a front body location to a record |
 | _**Trigger**_ | Patient chooses the "View Front Body Parts" option. |
 | _**Actor**_ | Patient |
@@ -81,6 +84,7 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 
 | _Use Case_ | AddBackBodyLocationToRecord|
 | --- | --- |
+| _**User Story**_ | US 11.01.01, US 11.02.01, US 11.04.01, US 11.05.01, US 11.06.01, US 11.07.01 |
 | _**Brief Description**_ | Patient adds a back body location to a record |
 | _**Trigger**_ | Patient chooses the "View Back Body Parts" button.|
 | _**Actor**_ | Patient |
@@ -106,7 +110,7 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 
 | _Use Case_ | AddGeoLocationToRecord|
 | --- | --- |
-| _**User Story**_ |  |
+| _**User Story**_ | US 02.03.01 |
 | _**Brief Description**_ | Patient adds a geo location to a record |
 | _**Trigger**_ | Patient chooses the "Show Map" option.|
 | _**Actor**_ | Patient |
@@ -131,7 +135,7 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 
 | _Use Case_ | EditOrDeleteRecord |
 | --- | --- |
-| _**User Story**_ |  |
+| _**User Story**_ | US 08.01.01 |
 | _**Brief Description**_ | The patient can edit the details for any one of their records, online or offline |
 | _**Trigger**_ | The patient chooses the ‘Edit Record’ option |
 | _**Actor**_ | Patient |
