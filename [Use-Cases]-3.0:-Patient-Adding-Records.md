@@ -41,7 +41,7 @@
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | PatientAddRecord|
-| _**Related Artifacts**_ | MakePhotoConsistent |
+| _**Related Artifacts**_ | N/A |
 | _**Notes**_ |  N/A |
 
 
