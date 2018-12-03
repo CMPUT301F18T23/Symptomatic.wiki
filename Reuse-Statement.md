@@ -123,6 +123,8 @@ https://www.youtube.com/watch?v=VOl3gkHJf1Q&index=9&list=PLgCYzUzKIBE-vInwQhGSdn
 
 Note: The above video series by CodingWithMitch as used in map/geolocation implementation. 
 
+Gianluca Segato, How to Use FontAwesome in an Android App
+https://code.tutsplus.com/tutorials/how-to-use-fontawesome-in-an-android-app--cms-24167, Sep 12, 2015. Retrieved Nov 30, 2018. 
 
 
 
