@@ -80,10 +80,10 @@
 | _Use Case_ | EditOrDeleteProblem |
 | --- | --- |
 | _**Brief Description**_ | The patient can edit the details for any one of their problems, online or offline |
-| _**Trigger**_ | The patient chooses the ‘Edit Problem’ option |
+| _**Trigger**_ | The patient chooses the ‘Edit’ option |
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | The patient knows which problem and its corresponding details that they want to edit or delete |
-| _**Basic Flow**_ | 1. The system prompts the user if they want to edit the details of any one of their problems <br/> 2. The system takes the user to a different page with filled inputs <br/> 3. The user can edit the title for the problem <br/> 4. The user can edit the start date for the problem <br/> 5. The user can edit the brief description for the problem <br/> 6. The user can delete the full problem 7. The user saves the problem |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to edit the details of any one of their problems <br/> 2. The system takes the user to a different page with filled inputs <br/> 3. The user can edit the title for the problem <br/> 4. The user can edit the start date for the problem <br/> 5. The user can edit the brief description for the problem <br/> 6. The user can delete the full problem <br/> 7. The user can save the problem |
 | _**Alternative Flow**_ | 2. User doesn’t change anything <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System saves unaltered problem |
 | _**Exception Flow**_ | 4. The user enters an incorrect start date (e.g. future date, not correct date format) <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System raises an exception and prompts the user to re-enter the date <br/> 7. The user presses back without saving <br/> &nbsp;&nbsp;&nbsp;&nbsp; 7.1 System raises a message confirming unsaved exit |
 | _**Post-Condition**_ | On success, the edit has been made and is updated in the problem’s list once connectivity is regained |
