@@ -8,7 +8,7 @@
 | _**Trigger**_ | Patient chooses the "Add Record" option. |
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | Patient knows which problem they want to add a record to. |
-| _**Basic Flow**_ | 1. System takes user to a different pages with input blanks <br/>2. User adds a title  <br/>3. User can add: <br/> &nbsp;&nbsp;&nbsp;- Photos (up to 10) <br/> &nbsp;&nbsp;&nbsp;- A comment <br/> &nbsp;&nbsp;&nbsp;- A Geolocation <br/> &nbsp;&nbsp;&nbsp;- A body-location <br/> 4. User saves the record with a timestamp. |
+| _**Basic Flow**_ | 1. System takes user to a different pages with input blanks <br/>2. User adds a title  <br/>3. User can add: <br/> &nbsp;&nbsp;&nbsp; - A comment <br/> &nbsp;&nbsp;&nbsp;- A Geolocation <br/> &nbsp;&nbsp;&nbsp;- A body-location <br/> &nbsp;&nbsp;&nbsp;- Photos from gallery or camera (up to 10) <br/> 4. User saves the record with a timestamp. |
 | _**Alternative Flow**_ | 1. User doesn't fill out any blanks <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System prompts user to enter at least a title. |
 | _**Exception Flow**_ | 5A. User has more than 2 body-location pictures. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5A.1 System throws exception and does not allow user to add a photo, displaying message: "No more than 2 photos allowed". <br/> <br/> 5B. The user does not indicate front and back body-location photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5B.1 System throws an exception and prompts the user to specify front and back body location photos. <br/> <br/> 8. The user presses back without saving the record. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 8.1 System confirms that the user wants to exit without saving. |
 | _**Post-Condition**_ | On success, the record has been added to the selected problem and updated in the problem’s list. |
