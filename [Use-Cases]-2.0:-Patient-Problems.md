@@ -72,7 +72,7 @@
 
 </details>
 
-## 2.4 EditProblem
+## 2.4 EditOrDeleteProblem
 
 <details>
 <summary>Click here to expand. </summary> 
