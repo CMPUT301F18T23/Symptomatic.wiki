@@ -1,4 +1,4 @@
-##  4.1 PatientAddRecord
+##  3.1 PatientAddRecord
 <details>
 <summary>Click here to expand.</summary>
 
@@ -23,7 +23,7 @@
 <br/>
 </details>
 
-##  4.2 AddPhotoToRecord
+##  3.2 AddPhotoToRecord
 <details>
 <summary>Click here to expand.</summary>
 
@@ -48,7 +48,7 @@
 <br/>
 </details>
 
-##  4.3 MakePhotoConsistent
+##  3.3 MakePhotoConsistent
 <details>
 <summary>Click here to expand.</summary>
 
@@ -73,7 +73,7 @@
 <br/>
 </details>
 
-##  4.4 AddBodyLocationToRecord
+##  3.4 AddBodyLocationToRecord
 <details>
 <summary>Click here to expand.</summary>
 
@@ -98,7 +98,7 @@
 <br/>
 </details>
 
-##  4.5 AddGeoLocationToRecord
+##  3.5 AddGeoLocationToRecord
 <details>
 <summary>Click here to expand.</summary>
 
