@@ -110,7 +110,6 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 
 
 Deliverables/Goals: 
-- We must get elasticSearch working early and all database code converted to elasticSearch. 
 - Incomplete tasks have been pushed forward from project part 4.
 - Finish any possible underlying issues from project part 4.
 - Finish photo functionality. 
