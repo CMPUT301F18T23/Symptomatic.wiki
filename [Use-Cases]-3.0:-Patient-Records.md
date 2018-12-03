@@ -57,7 +57,7 @@ _WOW Factor: Paper Doll Cut-Out of Front Body_
 
 | _Use Case_ | AddFrontBodyLocationToRecord|
 | --- | --- |
-| _**User Story**_ | US 11.01.01, US 11.02.01, US 11.04.01, US 11.05.01, US 11.06.01, US 11.07.01 |
+| _**User Story**_ | US 11.01.01, US 11.02.01, US 11.04.01, US 11.05.01, US 11.06.01, US 11.07.01, "WOW Factor" |
 | _**Brief Description**_ | Patient adds a front body location to a record |
 | _**Trigger**_ | Patient chooses the "View Front Body Parts" option. |
 | _**Actor**_ | Patient |
@@ -69,8 +69,8 @@ _WOW Factor: Paper Doll Cut-Out of Front Body_
 | _**Qualities**_ | System surrounds the selected front body location(s) with a box. |
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
-| _**Extends**_ | PatientAddRecord|
-| _**Related Artifacts**_ | AddBackBodyLocationToRecord |
+| _**Extends**_ | PatientAddRecord, AddBackBodyLocationToRecord|
+| _**Related Artifacts**_ | N/A |
 | _**Notes**_ | N/A |
 
 
@@ -84,7 +84,7 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 
 | _Use Case_ | AddBackBodyLocationToRecord|
 | --- | --- |
-| _**User Story**_ | US 11.01.01, US 11.02.01, US 11.04.01, US 11.05.01, US 11.06.01, US 11.07.01 |
+| _**User Story**_ | US 11.01.01, US 11.02.01, US 11.04.01, US 11.05.01, US 11.06.01, US 11.07.01, "WOW Factor |
 | _**Brief Description**_ | Patient adds a back body location to a record |
 | _**Trigger**_ | Patient chooses the "View Back Body Parts" button.|
 | _**Actor**_ | Patient |
@@ -96,8 +96,8 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 | _**Qualities**_ | System surrounds the selected back body location(s) with a box. |
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
-| _**Extends**_ | PatientAddRecord|
-| _**Related Artifacts**_ | AddFrontBodyLocationToRecord |
+| _**Extends**_ | PatientAddRecord, AddFrontBodyLocationToRecord|
+| _**Related Artifacts**_ | N/A |
 | _**Notes**_ | N/A |
 
 
