@@ -5,6 +5,7 @@
 
 | _Use Case_ | AddPatient |
 | --- | --- |
+| _**User Story**_| US 07.01.01, US 03.06.01 |
 | _**Brief Description**_ | Care provider adds a patient to their list of patients |
 | _**Trigger**_ | Care provider presses ‘Add Patient’ button |
 | _**Actor**_ | Care provider |
@@ -29,6 +30,7 @@
 
 | _Use Case_ | ViewPatients |
 | --- | --- |
+| _**User Story**_| US 06.01.01, US 07.01.01 |
 | _**Brief Description**_ | Care provider wants to look at a list of their assigned patients |
 | _**Trigger**_ | Care provider presses ‘View Patients’ button |
 | _**Actor**_ | Care Provider |
@@ -53,6 +55,7 @@
 
 | _Use Case_ | ViewPatientProblems |
 | --- | --- |
+| _**User Story**_| US 07.01.02 |
 | _**Brief Description**_ | Care provider wants to see a list of their patients’ problems  |
 | _**Trigger**_ | Care provider presses on 'Problems' button |
 | _**Actor**_ | Care Provider  |
@@ -77,6 +80,7 @@
 
 | _Use Case_ | CareProviderAddsComment |
 | --- | --- |
+| _**User Story**_| US 07.01.03 |
 | _**Brief Description**_ | Care provider adds a comment to one of their patient’s problem |
 | _**Trigger**_ | Care provider chooses the ‘Add Comment’ option |
 | _**Actor**_ | Care Provider|
