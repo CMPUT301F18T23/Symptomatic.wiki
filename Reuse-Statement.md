@@ -4,6 +4,9 @@ Instances of software reuse.
 Coding with Mitch, How to use Android Firebase
 https://www.youtube.com/playlist?list=PLgCYzUzKIBE_cyEsXgIcwC3P8ipvlSFd_, Nov 17, 2017, retrieved Nov 16, 2018.
 
+Scanning Via Intent
+https://github.com/zxing/zxing/wiki/Scanning-Via-Intent, Nov 18, 2017, retrieved Nov 23, 2018.
+
 Abram Hindle, Student Picker for Android: 3 Developing and Testing the Model
 https://www.youtube.com/watch?v=k9ZNbsc0Qgo , Sep 11, 2014, retrieved Nov 15, 2018.
 
