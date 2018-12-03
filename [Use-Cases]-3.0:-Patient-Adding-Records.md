@@ -110,7 +110,7 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 | _**Trigger**_ | Patient chooses the "Add geolocation" option.|
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | Patient knows which location they want to add |
-| _**Basic Flow**_ | 1. System opens map view <br/>2. User pins location  <br/>3. System saves location <br/> 4. System returns to record page. |
+| _**Basic Flow**_ | 1. System opens map view <br/>2. User searches a location 3. User pins location  <br/>4. User selects save and the system saves location <br/> 4. System returns to record page. |
 | _**Alternative Flow**_ | 1. User cancels selection. </br> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System returns to record view. |
 | _**Exception Flow**_ | N/A |
 | _**Post-Condition**_ | On success, entered geolocation is added to the record. |
