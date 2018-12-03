@@ -164,10 +164,10 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 10.02.01
 - [X] ViewMap--Nick & Ahzam
   - [X] US 10.03.01
-- [ ] ViewProfile--Nick & Ahzam
-  - [ ] US 03.03.01
-- [ ] CareProviderAddsComment--Ahzam
-  - [ ] US 07.01.01
+- [X] ViewProfile--Nick & Ahzam
+  - [X] US 03.03.01
+- [X] CareProviderAddsComment--Ahzam
+  - [X] US 07.01.01
 - [X] EditContactInfo--Nick
   - [X] US 03.02.01
 - [X] SlideShowMode--Amy & Helen
