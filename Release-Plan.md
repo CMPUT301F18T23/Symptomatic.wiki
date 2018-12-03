@@ -166,10 +166,10 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment--Ahzam
   - [ ] US 07.01.01
-- [ ] EditContactInfo--Nick
-  - [ ] US 03.02.01
-- [ ] SlideShowMode--Amy & Helen
-  - [ ] US 02.10.01
+- [X] EditContactInfo--Nick
+  - [X] US 03.02.01
+- [X] SlideShowMode--Amy & Helen
+  - [X] US 02.10.01
 - [X] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
 - [X] Functional testing--Entire group  
