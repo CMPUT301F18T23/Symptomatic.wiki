@@ -36,7 +36,7 @@
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | User knows which photo records they want to view. |
 | _**Basic Flow**_ | 1. System takes user to a different page, displaying the first photo of the record <br/> 2. User can view the next photo by selecting the 'Next' button. <br/> 3. User can view the previous photo by selecting the 'Previous' button |
-| _**Alternative Flow**_ | 1. No photos associated with a problem <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System displays message saying "No photos exists. You may add photos in Edit Record." <br/> 2. Only one photo record exists or end of photos reached. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying "No other photos to view". |
+| _**Alternative Flow**_ | 1A. No photos associated with a problem <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "No photos exists. You may add photos in Edit Record." <br/>  1B. If user wants to exit <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 User can press back on their phone to return to previous activity  2. Only one photo record exists or end of photos reached. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System displays message saying "No other photos to view".|
 | _**Exception Flow**_ | N/A |
 | _**Post-Condition**_ | On success, the photo records of a given problem are able to be viewed as a slideshow. |
 | _**Qualities**_ | N/A |
@@ -63,10 +63,10 @@
 | _**Pre-Condition**_ | User is viewing a record that has an attached geolocation. |
 | _**Basic Flow**_ | 1. System opens a map up, pinpointing the geolocation of the record. |
 | _**Alternative Flow**_ | N/A |
-| _**Exception Flow**_ | 1. System is unable to load photos due to database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load geolocation. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity <br/> |
-| _**Post-Condition**_ | On success, the map opens up showing the single geolocation|
+| _**Exception Flow**_ | 1A. System is unable to load photos due to database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load geolocation. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity <br/> 1B. If user wants to exit <br/> 1B.1 &nbsp;&nbsp;&nbsp;&nbsp; User presses back arrow at the top left corner to return to previous activity |
+| _**Post-Condition**_ | On success, the map opens up showing the single geolocation |
 | _**Qualities**_ | N/A |
-| _**Contraints**_ | N/A |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | ViewRecordsOfProblem |
 | _**Related Artifacts**_ | N/A |
@@ -89,7 +89,7 @@
 | _**Pre-Condition**_ | N/A |
 | _**Basic Flow**_ | 1. System takes user to a map which will show records at their respective geolocation with a circle. The circle will have a number inside representing the number of records at the location. |
 | _**Alternative Flow**_ | N/A |
-| _**Exception Flow**_ | 1. System is unable to load map due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load map. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity <br/> 1B. System is unable to load map due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Unable to load map due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.3 Go back to 1 |
+| _**Exception Flow**_ | 1. System is unable to load map due to database error/corruption<br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.1 System displays message saying "Unable to load map. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1A.2 System returns to previous activity |
 | _**Post-Condition**_ | On success, a map will open which will show all the records that have a geolocation attached to them. |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
