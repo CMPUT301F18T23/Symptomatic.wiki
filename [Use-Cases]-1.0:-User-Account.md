@@ -40,7 +40,7 @@
 | _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
 | _**Constraints**_ | N/A |
 | _**Includes**_ | N/A |
-| _**Extends**_ | Login |
+| _**Extends**_ | Login, PatientViewProfile, CareProviderViewPatientProfile |
 | _**Related Artifacts**_ | EditContactInfo |
 | _**Notes**_ | N/A |
 
@@ -70,12 +70,12 @@
 
 </details>
 
-## 1.4 Care Provider Viewing their Profile
+## 1.4 Care Provider Viewing Patient's Profile
 
 <details>
 <summary>Click here to expand. </summary> 
 
-| _Use Case_ | CareProviderViewProfile |
+| _Use Case_ | CareProviderViewPatientProfile |
 | --- | --- |
 | _**Brief Description**_ | The user can view their patient profiles with their contact information |
 | _**Trigger**_ | The user selects the 'Contact Info' button |
