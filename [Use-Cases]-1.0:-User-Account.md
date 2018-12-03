@@ -30,7 +30,7 @@
 
 | _Use Case_ | CreateAccount |
 | --- | --- |
-| _** User Story**_ | US 03.01.01, US 03.01.02, US 03.01.03 |
+| _**User Story**_ | US 03.01.01, US 03.01.02, US 03.01.03 |
 | _**Brief Description**_ | The user creates an account with their contact information and by making a unique UserID |
 | _**Trigger**_ | User presses ‘Create Account’ button on application launch |
 | _**Actor**_ | Patient, Care Provider |
