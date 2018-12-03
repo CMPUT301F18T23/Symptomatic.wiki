@@ -80,7 +80,7 @@
 
 | _Use Case_ | CareProviderAddsComment |
 | --- | --- |
-| _**User Story**_| US 07.01.03 |
+| _**User Story**_| US 02.07.01, US 07.01.03 |
 | _**Brief Description**_ | Care provider adds a comment to one of their patient’s problem |
 | _**Trigger**_ | Care provider chooses the ‘Add Comment’ option |
 | _**Actor**_ | Care Provider|
