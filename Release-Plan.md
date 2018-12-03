@@ -71,10 +71,10 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 01.01.01
   - [X] US 01.01.02
   - [X] US 01.01.03
-- [X] EditProblem--Nick
+- [X] EditOrDeleteProblem--Nick
   - [X] US 01.03.01
-- [X] DeleteProblem--Nick
   - [X] US 01.04.01
+  - [X] US 08.01.01
 - [X] ViewProblemList--Nick
   - [X] US 01.02.01 
 - [X] PatientAddsRecord--Nick & Amy & Helen
@@ -84,6 +84,10 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 02.06.01
   - [X] US 02.08.01
   - [X] US 09.01.02
+  - [X] US 11.05.01
+  - [X] US 11.06.01
+  - [X] US 11.07.01
+  - [X] US 11.09.01
 - [X] SaveDate--Ryan & Aaron
 - [X] SyncData--Ryan & Aaron
   - [X] US 08.01.01
@@ -148,9 +152,18 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 - [X] PatientAddsRecord--Nick & Amy & Helen
   - [X] US 02.04.01
   - [X] US 09.01.02
+- [X] EditOrDeleteRecord--Nick & Amy & Helen
+  - [X] US 08.01.01
 - [X] ViewPhotos--Amy & Helen
   - [X] 09.02.01
-- [X] AddBodyLocationToRecord--Ryan & Aaron 
+- [X] AddFrontBodyLocationToRecord--Ryan & Aaron 
+  - [X] US 11.01.01
+  - [X] US 11.02.01
+  - [X] US 11.04.01
+  - [X] US 11.05.01
+  - [X] US 11.06.01
+  - [X] US 11.07.01
+- [X] AddBackBodyLocationToRecord--Ryan & Aaron 
   - [X] US 11.01.01
   - [X] US 11.02.01
   - [X] US 11.04.01
@@ -175,7 +188,8 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 - [X] Login--Ahzam & Ryan
   - [X] US 03.04.01
   - [X] US 03.05.01
-- [X] QRCode--Ahzam
+  - [X] US 03.07.01
+- [X] ViewQRCode--Ahzam
   - [X] US 03.06.01
   - [X] US 03.07.01
 - [X] Integration testing--Entire group 
