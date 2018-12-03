@@ -1,4 +1,4 @@
-## 5.1 AddPatient
+## 4.1 AddPatient
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -22,7 +22,7 @@
 
 </details>
 
-## 5.2 ViewPatients
+## 4.2 ViewPatients
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -46,7 +46,7 @@
 
 </details>
 
-## 5.3 ViewPatientProblems
+## 4.3 ViewPatientProblems
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -70,7 +70,7 @@
 
 </details>
 
-## 5.4 CareProviderAddsComment
+## 4.4 CareProviderAddsComment
 
 <details>
 <summary>Click here to expand. </summary> 
