@@ -6,7 +6,7 @@
 | _Use Case_ | AddProblem |
 | --- | --- |
 | _**Brief Description**_ |  Patient creates a new problem to track in the app, online or offline |
-| _**Trigger**_ | The patient chooses the ‘Add New Problem’ option |
+| _**Trigger**_ | The patient chooses the ‘Add Problem’ option from the menu at the top right corner of the screen |
 | _**Actor**_ | Patient  |
 | _**Pre-Condition**_ | Patient has a problem they want to record |
 | _**Basic Flow**_ | 1. System prompts user if they want to add a problem <br/> 2. The system takes the user to a different page with input blanks <br/> 3. The user enters a title for the problem <br/> 4. The user enters the start date for the problem, or leaves it blank for the current time.<br/> 5. The user may enter a brief description of the problem <br/> 6. The user saves the problem |
