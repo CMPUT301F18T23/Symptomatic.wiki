@@ -155,6 +155,9 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 11.01.01
   - [X] US 11.02.01
   - [X] US 11.04.01
+  - [X] US 11.05.01
+  - [X] US 11.06.01
+  - [X] US 11.07.01
 - [X] AddGeolocationToRecord--Nick 
   - [X] US 02.03.01
 - [X] ViewGeolocation--Nick & Ahzam
@@ -170,6 +173,12 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 03.02.01
 - [X] SlideShowMode--Amy & Helen
   - [X] US 02.10.01
+- [X] Login--Ahzam & Ryan
+  - [X] US 03.04.01
+  - [X] US 03.05.01
+- [X] QRCode--Ahzam
+  - [X] US 03.06.01
+  - [X] US 03.07.01
 - [X] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
 - [X] Functional testing--Entire group  
