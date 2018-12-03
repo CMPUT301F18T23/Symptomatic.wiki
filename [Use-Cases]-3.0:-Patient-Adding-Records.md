@@ -121,6 +121,32 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 | _**Related Artifacts**_ | N/A |
 | _**Notes**_ | N/A |
 
+## 3.6 EditOrDeleteRecord
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | EditOrDeleteRecord |
+| --- | --- |
+| _**User Story**_ |  |
+| _**Brief Description**_ | The patient can edit the details for any one of their records, online or offline |
+| _**Trigger**_ | The patient chooses the ‘Edit Record’ option |
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | The patient knows which record and its corresponding details that they want to edit or delete |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to edit the details of any one of their records <br/> 2. The system takes the user to a different page with filled inputs <br/> 3. The user can edit the title for the record <br/> 4. The user can edit the start date for the record <br/> 5. The user can edit the brief description for the record <br/> 6. The user can delete the full record <br/> 7. The user can save the record | 
+| _**Alternative Flow**_ | 2. User doesn’t change anything <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 System saves unaltered record|
+| _**Exception Flow**_ | 4. The user enters an incorrect start date (e.g. future date, not correct date format) <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System raises an exception and prompts the user to re-enter the date <br/> 7. The user presses back without saving <br/> &nbsp;&nbsp;&nbsp;&nbsp; 7.1 System raises a message confirming unsaved exit |
+| _**Post-Condition**_ | On success, the edit has been made and is updated in the record's list once connectivity is regained |
+| _**Qualities**_ | N/A|
+| _**Constraints**_ | N/A |
+| _**Includes**_ | AddRecord|
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | ViewRecordList|
+| _**Notes**_ | N/A |
+
+</details>
+
+
 
 <br/>
 </details>
