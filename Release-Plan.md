@@ -101,7 +101,9 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 07.01.01
 - [X] AddPatient--Ahzam
   - [X] US 07.01.01
+  - [X] US 03.06.01
 - [X] ViewPatientProblems--Ahzam
+  - [X] US 07.01.02
 - [X] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
 - [X] Functional testing--Entire group 
@@ -180,7 +182,7 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
 - [X] ViewProfile--Nick & Ahzam
   - [X] US 03.03.01
 - [X] CareProviderAddsComment--Ahzam
-  - [X] US 07.01.01
+  - [X] US 07.01.03
 - [X] EditContactInfo--Nick
   - [X] US 03.02.01
 - [X] SlideShowMode--Amy & Helen
