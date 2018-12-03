@@ -103,7 +103,7 @@
 | --- | --- |
 | _**Brief Description**_ | The user wants to edit their contact information |
 | _**Trigger**_ | User presses the 'Profile' button |
-| _**Actor**_ | Patient, Care Provider |
+| _**Actor**_ | Patient |
 | _**Pre-Condition**_ | The user knows their new contact information |
 | _**Basic Flow**_ | 1. The system takes the user to a different page displaying the current contact information <br/> 2. The user selects the 'Edit Info' button <br/> 3. The user can edit their e-mail <br/> 4. The user can edit their phone number <br/> 5. User saves edits |
 | _**Alternative Flow**_ | 2. If the user does not want to make any changes <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User selects the 'Close' button to return to the home activity |
@@ -111,9 +111,9 @@
 | _**Post-Condition**_ | On success, the edit has been made and has been updated on the user’s profile. |
 | _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
 | _**Constraints**_ | N/A |
-| _**Includes**_ | N/A |
-| _**Extends**_ | Login |
-| _**Related Artifacts**_ | ViewProfile |
+| _**Includes**_ | Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | PatientViewProfile, CareProviderViewPatientProfile |
 | _**Notes**_ | N/A |
 
 </details>
