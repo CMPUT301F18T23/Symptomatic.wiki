@@ -1,4 +1,4 @@
-## 7.1 PatientSearchesRecordsOrProblems
+## 6.1 PatientSearchesRecordsOrProblems
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -22,7 +22,7 @@
 
 </details>
 
-## 7.2 CareProviderSearchesRecordsOrProblems
+## 6.2 CareProviderSearchesRecordsOrProblems
 
 <details>
 <summary>Click here to expand. </summary> 
