@@ -4,6 +4,7 @@
 
 | _Use Case_ | ViewRecordsOfProblem|
 | --- | --- |
+| _**User Story**_ | US 02.01.01 |
 | _**Brief Description**_ | User views all records associated with a certain problem. |
 | _**Trigger**_ | User presses on a problem |
 | _**Actor**_ | Patient, Care Provider |
@@ -29,6 +30,7 @@
 
 | _Use Case_ | ViewPhotos |
 | --- | --- |
+| _**User Story**_ | US 09.02.01|
 | _**Brief Description**_ | Allows user to view all pictures attached to a record. |
 | _**Trigger**_ | User selects the 'View Photos' button within a record. |
 | _**Actor**_ | Patient, Care Provider |
@@ -55,6 +57,7 @@
 
 | _Use Case_ | SlideshowMode |
 | --- | --- |
+| _**User Story**_ | US 02.10.01 |
 | _**Brief Description**_ | Patient can browse photo records by clicking so that it 'animates' changes to a care provider. |
 | _**Trigger**_ | User selects the 'Slideshow Mode' option. |
 | _**Actor**_ | Patient |
@@ -80,6 +83,7 @@
 
 | _Use Case_ | ViewGeolocation |
 | --- | --- |
+| _**User Story**_ | US 10.01.01, US 10.02.01|
 | _**Brief Description**_ | User views the geolocation of a certain record on the map |
 | _**Trigger**_ | User selects the 'View Geolocation' option within a record. |
 | _**Actor**_ | Patient |
@@ -105,6 +109,7 @@
 
 | _Use Case_ | ViewMap|
 | --- | --- |
+| _**User Story**_ | US 10.03.01 |
 | _**Brief Description**_ | User views map, which shows all records that have a geolocation attached to it.  |
 | _**Trigger**_ | User presses the 'View map' option. |
 | _**Actor**_ | Patient, Care Provider |
