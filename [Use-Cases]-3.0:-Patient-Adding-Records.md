@@ -15,7 +15,7 @@
 | _**Qualities**_ | Syncing data will run without long delays, four seconds or less, for the user. |
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
-| _**Extends**_ | AddPhotoToRecord, AddBodyLocationToRecord|
+| _**Extends**_ | AddPhotoToRecord, AddFrontBodyLocationToRecord, AddBackBodyLocationToRecord|
 | _**Related Artifacts**_ | ViewProblemList|
 | _**Notes**_ | (Optional) Character limits for title and comments. |
 
