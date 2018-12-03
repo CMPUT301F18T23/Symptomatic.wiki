@@ -48,32 +48,7 @@
 <br/>
 </details>
 
-##  3.3 MakePhotoConsistent
-<details>
-<summary>Click here to expand.</summary>
-
-| _Use Case_ | MakePhotoConsistent|
-| --- | --- |
-| _**Brief Description**_ | Patient uses some method to take consistent photos |
-| _**Trigger**_ | Patient chooses the 'Make Consistent' option. |
-| _**Actor**_ | Patient |
-| _**Pre-Condition**_ | Patient knows the photo they want to make consistent. |
-| _**Basic Flow**_ | 1. System overlays the consistency tool on top of the camera view <br/>2. User takes photo utilizing the application's method in taking consistent photos. |
-| _**Alternative Flow**_ | 1. User doesn't want to make the photo consistent. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System removes consistency tool overlay. |
-| _**Exception Flow**_ | N/A |
-| _**Post-Condition**_ | On success, photos taken are consistent and show clear progression. |
-| _**Qualities**_ | N/A |
-| _**Contraints**_ | N/A |
-| _**Includes**_ | Login |
-| _**Extends**_ | AddPhotoToRecord|
-| _**Related Artifacts**_ | N/A|
-| _**Notes**_ | WOW Factor: Using the _Onion Skin_ technique, users can overlap their previous pictures with their current picture to make photos more consistent. |
-
-
-<br/>
-</details>
-
-##  3.4 AddBodyLocationToRecord
+##  3.3 AddBodyLocationToRecord
 <details>
 <summary>Click here to expand.</summary>
 
@@ -98,7 +73,7 @@
 <br/>
 </details>
 
-##  3.5 AddGeoLocationToRecord
+##  3.4 AddGeoLocationToRecord
 <details>
 <summary>Click here to expand.</summary>
 
