@@ -5,6 +5,7 @@
 
 | _Use Case_ | AddProblem |
 | --- | --- |
+| _**User Story**_ | US 01.01.01, US 01.01.02, US 01.01.03|
 | _**Brief Description**_ |  Patient creates a new problem to track in the app, online or offline |
 | _**Trigger**_ | The patient chooses the ‘Add Problem’ option from the menu at the top right corner of the screen |
 | _**Actor**_ | Patient  |
@@ -29,6 +30,7 @@
 
 | _Use Case_ | ViewProblemList |
 | --- | --- |
+| _**User Story**_ | US 01.02.01 |
 | _**Brief Description**_ | Patient views a list of their problems |
 | _**Trigger**_ | The patient chooses the ‘View Problems option |
 | _**Actor**_ | Patient |
@@ -54,6 +56,7 @@
 
 | _Use Case_ | ViewFullProblem |
 | --- | --- |
+| _**User Story**_ | US 01.02.01 |
 | _**Brief Description**_ | Patient views all the details of the selected problem |
 | _**Trigger**_ | The patient chooses the ‘View Full Problem’ option |
 | _**Actor**_ | Patient |
@@ -79,6 +82,7 @@
 
 | _Use Case_ | EditOrDeleteProblem |
 | --- | --- |
+| _**User Story**_ | US 01.03.01, US 01.04.01, US 08.01.01 |
 | _**Brief Description**_ | The patient can edit the details for any one of their problems, online or offline |
 | _**Trigger**_ | The patient chooses the ‘Edit’ option |
 | _**Actor**_ | Patient |
