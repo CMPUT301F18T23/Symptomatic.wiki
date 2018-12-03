@@ -35,7 +35,7 @@
 | _**Pre-Condition**_ | Patient wants to view their past problems |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their problems <br/> 2. The system takes the user to a different activity that presents the list of their problems |
 | _**Alternative Flow**_ | 2A. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays no problems |
-| _**Exception Flow**_ | 2B. System is unable to load problem list due to database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying "Unable to load. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.3 Go back to 2 |
+| _**Exception Flow**_ | 2B. System is unable to load problem list due to database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying "Unable to load. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 Go back to 2 |
 | _**Post-Condition**_ | On success, the patient can view the list of their problems and its associated information including their title, date, and a number of records. |
 | _**Qualities**_ | The list should be scrollable, ordered, and neat |
 | _**Contraints**_ | Each problem listed needs a title, start date, and number of records |
