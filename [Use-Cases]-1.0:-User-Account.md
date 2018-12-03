@@ -5,7 +5,7 @@
 
 | _Use Case_ | Login |
 | --- | --- |
-| _**User Story**_ |
+| _**User Story**_ | US 03.04.01 |
 | _**Brief Description**_ | User can login with their unique UserID or QR code to their account |
 | _**Trigger**_ | On application launch |
 | _**Actor**_ | Patient, Care Provider |
@@ -30,6 +30,7 @@
 
 | _Use Case_ | CreateAccount |
 | --- | --- |
+| _** User Story**_ | US 03.01.01, US 03.01.02, US 03.01.03 |
 | _**Brief Description**_ | The user creates an account with their contact information and by making a unique UserID |
 | _**Trigger**_ | User presses ‘Create Account’ button on application launch |
 | _**Actor**_ | Patient, Care Provider |
@@ -54,6 +55,7 @@
 
 | _Use Case_ | PatientViewProfile |
 | --- | --- |
+| _**User Story**_| US 03.03.01, US 03.05.01 |
 | _**Brief Description**_ | The user can view their profile with their contact information |
 | _**Trigger**_ | The user selects the 'Profile' button |
 | _**Actor**_ | Patient |
@@ -78,6 +80,7 @@
 
 | _Use Case_ | CareProviderViewPatientProfile |
 | --- | --- |
+| _**User Story**_| US 03.03.01, US 03.05.01 |
 | _**Brief Description**_ | The user can view their patient profiles with their contact information |
 | _**Trigger**_ | The user selects the 'Contact Info' button |
 | _**Actor**_ | Care Provider, Patient|
@@ -102,6 +105,7 @@
 
 | _Use Case_ | EditContactInfo |
 | --- | --- |
+| _**User Story**_| US 03.02.01 |
 | _**Brief Description**_ | The user wants to edit their contact information |
 | _**Trigger**_ | User presses the 'Profile' button |
 | _**Actor**_ | Patient |
@@ -126,6 +130,7 @@
 
 | _Use Case_ | ViewQRCode|
 | --- | --- |
+| _**User Story**_ | US 03.06.01, US 03.07.01 |
 | _**Brief Description**_ | The user can view their unique QR code |
 | _**Trigger**_ | User selects 'View QR Code' |
 | _**Actor**_ | Patient, Care Provider |
