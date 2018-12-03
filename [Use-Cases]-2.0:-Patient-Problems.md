@@ -15,9 +15,9 @@
 | _**Post-Condition**_ | On success, the problem is saved |
 | _**Qualities**_ | N/A |
 | _**Constraints**_ | - Problems should have title and start-date as required fields. <br/> - The title input field allows a maximum of 30 characters to be entered by the user. <br/> - The description input field allows a maximum of 300 characters to be entered by the user. |
-| _**Includes**_ | N/A |
+| _**Includes**_ | Login |
 | _**Extends**_ | N/A |
-| _**Related Artifacts**_ | N/A |
+| _**Related Artifacts**_ | ViewProblemList |
 | _**Notes**_ | N/A |
 
 </details>
@@ -30,7 +30,7 @@
 | _Use Case_ | ViewProblemList |
 | --- | --- |
 | _**Brief Description**_ | Patient views a list of their problems |
-| _**Trigger**_ | The patient chooses the ‘View Problems List’ option |
+| _**Trigger**_ | The patient chooses the ‘View Problems option |
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | Patient wants to view their past problems |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their problems <br/> 2. The system takes the user to a different activity that presents the list of their problems |
