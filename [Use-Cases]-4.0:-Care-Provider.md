@@ -10,14 +10,14 @@
 | _**Actor**_ | Care provider |
 | _**Pre-Condition**_ | Care provider knows the UserID or has the QR code to scan of the patient they want to add |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to add a patient <br/> 2. The system takes the user to a different page with input blanks <br/> 3. The user enters UserID of the patient <br/> 4. The user saves the new patient |
-| _**Alternative Flow**_ | 2A. User selects 'Scan QR Code' <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User scans QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.2 System automatically saves the new patient 2B. <br/> 2B. User does not want to add a new patient <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 User selects cancel button to return to the home page |
+| _**Alternative Flow**_ | 2A. User selects 'Scan QR Code' <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User scans QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.2 System automatically saves the new patient <br/> 2B. User does not want to add a new patient <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 User selects cancel button to return to the home page |
 | _**Exception Flow**_ | 3. User enters a non-existent UserID or scans an invalid QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and goes to 3. |
 | _**Post-Condition**_ | On success, the patient has been added and has been updated on the care provider’s patient list |
 | _**Qualities**_ | N/A |
 | _**Constraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
-| _**Related Artifacts**_ | ViewPatients |
+| _**Related Artifacts**_ | ViewPatients, ViewPatientProblems, CareProviderAddsComment |
 | _**Notes**_ | N/A |
 
 </details>
@@ -58,7 +58,7 @@
 | _**Actor**_ | Care Provider  |
 | _**Pre-Condition**_ | Care provider has assigned patients  |
 | _**Basic Flow**_ | 1. System prompts user if they want to see patient problems <br/> 2. System takes user to different activity where the problems of their assigned patients are displayed |
-| _**Alternative Flow**_ |  2A. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays message saying ‘Empty List’ |
+| _**Alternative Flow**_ |  2A. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays no patient problems |
 | _**Exception Flow**_ | 2B.  System is unable to load list of patients due to lost database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying 'Unable to load patients. Please try again later." |
 | _**Post-Condition**_ | On success, user can see the problems of the patients they are assigned to |
 | _**Qualities**_ | N/A |
@@ -84,12 +84,12 @@
 | _**Basic Flow**_ | 1. The system prompts the user if they want to add a comment for the problem <br/> 2. The system takes the user to a different page with input blank <br/> 3. The user enters a comment for the problem <br/> 4. The user saves the comment for the problem |
 | _**Alternative Flow**_ |  2. User does not enter a comment for the problem <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 Do not save and prompt user to enter comment |
 | _**Exception Flow**_ | 4. User presses back without saving the comment <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System confirms that user wants to exit without saving |
-| _**Post-Condition**_ | On success, the comment has been added and is viewable to both the care provider and patient for the selected record |
+| _**Post-Condition**_ | On success, the comment has been added and is viewable to both the care provider and patient for the selected problem |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
-| _**Includes**_ | N/A |
+| _**Includes**_ | AddPatient |
 | _**Extends**_ | N/A |
-| _**Related Artifacts**_ | N/A |
+| _**Related Artifacts**_ | ViewPatientProblems |
 | _**Notes**_ | N/A |
 
 </details>
