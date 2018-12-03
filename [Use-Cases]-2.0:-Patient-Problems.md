@@ -77,7 +77,7 @@
 <details>
 <summary>Click here to expand. </summary> 
 
-| _Use Case_ | EditProblem |
+| _Use Case_ | EditOrDeleteProblem |
 | --- | --- |
 | _**Brief Description**_ | The patient can edit the details for any one of their problems, online or offline |
 | _**Trigger**_ | The patient chooses the ‘Edit Problem’ option |
