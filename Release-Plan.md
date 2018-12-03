@@ -146,32 +146,22 @@ Delegation of tasks:
 
 Note: The Use cases are listed in terms of priority: High priority use cases at the top, low priority at the bottom. (besides testing)
 
-- [ ] PatientAddsRecord--Nick & Amy & Helen
-  - [ ] US 02.04.01
-  - [ ] US 09.01.02
-
-- [ ] MakePhotoConsistent--Amy & Helen
-  - [ ] US 02.09.01
-- [ ] ViewPhotos--Amy & Helen
-  - [ ] 09.02.01
-- [ ] AddBodyLocationToRecord--Ryan & Aaron 
-  - [ ] US 11.01.01
-  - [ ] US 11.02.01
-  - [ ] US 11.03.01
-  - [ ] US 11.04.01
-- [ ] AddGeolocationToRecord--Nick & Ahzam
-  - [ ] US 02.03.01
-- [ ] ViewGeolocation--Nick & Ahzam
-  - [ ] US 10.01.01
-  - [ ] US 10.02.01
-- [ ] ViewMap--Nick & Ahzam
-  - [ ] US 10.03.01
-- [ ] SearchByKeyword--Ryan & Aaron
-  - [ ] US 04.01.01
-- [ ] SearchByGeoLocation--Ryan & Aaron
-  - [ ] US 04.02.01
-- [ ] SearchByBodyLocation--Ryan & Aaron
-  - [ ] US 04.02.01
+- [X] PatientAddsRecord--Nick & Amy & Helen
+  - [X] US 02.04.01
+  - [X] US 09.01.02
+- [X] ViewPhotos--Amy & Helen
+  - [X] 09.02.01
+- [X] AddBodyLocationToRecord--Ryan & Aaron 
+  - [X] US 11.01.01
+  - [X] US 11.02.01
+  - [X] US 11.04.01
+- [X] AddGeolocationToRecord--Nick 
+  - [X] US 02.03.01
+- [X] ViewGeolocation--Nick & Ahzam
+  - [X] US 10.01.01
+  - [X] US 10.02.01
+- [X] ViewMap--Nick & Ahzam
+  - [X] US 10.03.01
 - [ ] ViewProfile--Nick & Ahzam
   - [ ] US 03.03.01
 - [ ] CareProviderAddsComment--Ahzam
@@ -180,14 +170,14 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [ ] US 03.02.01
 - [ ] SlideShowMode--Amy & Helen
   - [ ] US 02.10.01
-- [ ] Integration testing--Entire group 
+- [X] Integration testing--Entire group 
   - This will be a continuous process throughout the development. 
-- [ ] Functional testing--Entire group  
+- [X] Functional testing--Entire group  
   - This will be a continuous process throughout the development. 
 
 
 
 *******
 
-- [ ] Wow Factors: 
-   - [ ] overlapping old photos with new photos (onion skin)
+- [X] Wow Factors: 
+   - [X] Paper Doll view for body parts
