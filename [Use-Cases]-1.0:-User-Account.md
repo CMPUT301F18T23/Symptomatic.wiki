@@ -40,8 +40,8 @@
 | _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
 | _**Constraints**_ | N/A |
 | _**Includes**_ | N/A |
-| _**Extends**_ | Login, PatientViewProfile, CareProviderViewPatientProfile |
-| _**Related Artifacts**_ | EditContactInfo |
+| _**Extends**_ | Login |
+| _**Related Artifacts**_ | EditContactInfo, PatientViewProfile, CareProviderViewPatientProfile |
 | _**Notes**_ | N/A |
 
 </details>
