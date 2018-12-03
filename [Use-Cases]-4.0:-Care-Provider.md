@@ -5,19 +5,19 @@
 
 | _Use Case_ | AddPatient |
 | --- | --- |
-| _**Brief Description**_ | Care provider adds a patient to his list of patients |
-| _**Trigger**_ | Care provider presses ‘Add a Patient’ button |
+| _**Brief Description**_ | Care provider adds a patient to their list of patients |
+| _**Trigger**_ | Care provider presses ‘Add Patient’ button |
 | _**Actor**_ | Care provider |
-| _**Pre-Condition**_ | Care provider knows the UserID of the patient they want to add |
+| _**Pre-Condition**_ | Care provider knows the UserID or has the QR code to scan of the patient they want to add |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to add a patient <br/> 2. The system takes the user to a different page with input blanks <br/> 3. The user enters UserID of the patient <br/> 4. The user saves the new patient |
-| _**Alternative Flow**_ | 2A. User selects 'Scan QR Code' <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User scans QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.2 System automatically saves the new patient 2B. <br/> 2B. User does not want to add a new patient <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 Have a cancel button |
-| _**Exception Flow**_ | 3. User enters a non-existent UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and prompts user to enter in another UserID |
+| _**Alternative Flow**_ | 2A. User selects 'Scan QR Code' <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User scans QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.2 System automatically saves the new patient 2B. <br/> 2B. User does not want to add a new patient <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 User selects cancel button to return to the home page |
+| _**Exception Flow**_ | 3. User enters a non-existent UserID or scans an invalid QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception go to 3. |
 | _**Post-Condition**_ | On success, the patient has been added and has been updated on the care provider’s patient list |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
-| _**Related Artifacts**_ | N/A |
+| _**Related Artifacts**_ | ViewPatients |
 | _**Notes**_ | N/A |
 
 </details>
@@ -54,7 +54,7 @@
 | _Use Case_ | ViewPatientProblems |
 | --- | --- |
 | _**Brief Description**_ | Care provider wants to see a list of their patients’ problems  |
-| _**Trigger**_ | Care provider presses on “View Patient Problems” button |
+| _**Trigger**_ | Care provider presses on 'Problems' button |
 | _**Actor**_ | Care Provider  |
 | _**Pre-Condition**_ | Care provider has assigned patients  |
 | _**Basic Flow**_ | 1. System prompts user if they want to see patient problems <br/> 2. System takes user to different activity where the problems of their assigned patients are displayed |
@@ -65,7 +65,7 @@
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
-| _**Related Artifacts**_ | N/A |
+| _**Related Artifacts**_ | AddPatient |
 | _**Notes**_ | N/A |
 
 </details>
@@ -77,19 +77,19 @@
 
 | _Use Case_ | CareProviderAddsComment |
 | --- | --- |
-| _**Brief Description**_ | Care provider adds a comment to one of their patient’s records |
+| _**Brief Description**_ | Care provider adds a comment to one of their patient’s problem |
 | _**Trigger**_ | Care provider chooses the ‘Add Comment’ option |
-| _**Actor**_ | Care Provider  |
+| _**Actor**_ | Care Provider|
 | _**Pre-Condition**_ | Care provider knows which problem and record they want to add a comment to |
-| _**Basic Flow**_ | 1. The system prompts the user if they want to add a comment for the problem <br/> 2. The system takes the user to a different page with input blank <br/> 3. The user enters a comment for the record <br/> 4. The user saves the comment for the record |
-| _**Alternative Flow**_ |  2. User does not enter a comment for the record <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 do not save and prompt user to enter comment |
-| _**Exception Flow**_ | 4. User presses back without saving the comment <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 system confirms that user wants to exit without saving |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to add a comment for the problem <br/> 2. The system takes the user to a different page with input blank <br/> 3. The user enters a comment for the problem <br/> 4. The user saves the comment for the problem |
+| _**Alternative Flow**_ |  2. User does not enter a comment for the problem <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 Do not save and prompt user to enter comment |
+| _**Exception Flow**_ | 4. User presses back without saving the comment <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System confirms that user wants to exit without saving |
 | _**Post-Condition**_ | On success, the comment has been added and is viewable to both the care provider and patient for the selected record |
-| _**Qualities**_ | Comment is a required field |
+| _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
-| _**Includes**_ |  SaveData, SyncData, Login |
+| _**Includes**_ | N/A |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | N/A |
-| _**Notes**_ | (Optional) Comment length |
+| _**Notes**_ | N/A |
 
 </details>
