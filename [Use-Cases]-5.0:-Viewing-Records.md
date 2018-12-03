@@ -24,7 +24,33 @@
 <br/>
 </details>
 
-##  5.2 SlideshowMode
+## 5.2 ViewFullRecord
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | ViewFullRecord |
+| --- | --- |
+| _**User Story**_ | US 02.01.01 |
+| _**Brief Description**_ | Patient views all the details of the selected record |
+| _**Trigger**_ | The patient chooses the ‘View Full Record’ option |
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | Patient wants to view their full past record |
+| _**Basic Flow**_ | 1. The system displays the full record with all its components and details |
+| _**Alternative Flow**_ | 2A. If no records have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays no records |
+| _**Exception Flow**_ | 2B. System cannot load the list of their problems due to database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying "Unable to load. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 Go back to 2 <br/> |
+| _**Post-Condition**_ | On success, the patient can view the list of their records and its associated information |
+| _**Qualities**_ | The list should be scrollable, ordered and neat |
+| _**Contraints**_ | Each record listed needs a title |
+| _**Includes**_ | Login, PatientAddRecord |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | EditOrDeleteRecord |
+| _**Notes**_ | N/A |
+
+
+</details>
+
+##  5.3 SlideshowMode
 <details>
 <summary>Click here to expand.</summary>
 
@@ -50,7 +76,7 @@
 <br/>
 </details>
 
-##  5.3 ViewGeolocation
+##  5.4 ViewGeolocation
 <details>
 <summary>Click here to expand.</summary>
 
@@ -76,7 +102,7 @@
 <br/>
 </details>
 
-##  5.4 ViewMap
+##  5.5 ViewMap
 <details>
 <summary>Click here to expand.</summary>
 
