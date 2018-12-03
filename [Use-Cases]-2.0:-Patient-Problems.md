@@ -92,8 +92,7 @@
 | _**Exception Flow**_ | 4. The user enters an incorrect start date (e.g. future date, not correct date format) <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System raises an exception and prompts the user to re-enter the date <br/> 7. The user presses back without saving <br/> &nbsp;&nbsp;&nbsp;&nbsp; 7.1 System raises a message confirming unsaved exit |
 | _**Post-Condition**_ | On success, the edit has been made and is updated in the problem’s list once connectivity is regained |
 | _**Qualities**_ | Set the text fields to have a maximum number of characters to physically signal the user that they've reached the character limit |
-| _**Constraints**_ | - The title input field allows a maximum of 30 characters to be entered by the user and won't let the user to type further. <br/>
-- The description input field allows a maximum of 300 characters to be entered by the user and won't let the user type further. |
+| _**Constraints**_ | - The title input field allows a maximum of 30 characters to be entered by the user and won't let the user to type further. <br/> - The description input field allows a maximum of 300 characters to be entered by the user and won't let the user type further. |
 | _**Includes**_ | AddProblem |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | ViewProblemList |
