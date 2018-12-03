@@ -46,31 +46,7 @@
 
 </details>
 
-## 1.3 Editing Contact information
-
-<details>
-<summary>Click here to expand. </summary> 
-
-| _Use Case_ | EditContactInfo |
-| --- | --- |
-| _**Brief Description**_ | The user wants to edit their contact information |
-| _**Trigger**_ | User presses the 'Profile' button |
-| _**Actor**_ | Patient, Care Provider |
-| _**Pre-Condition**_ | The user knows their new contact information |
-| _**Basic Flow**_ | 1. The system takes the user to a different page displaying the current contact information <br/> 2. The user selects the 'Edit Info' button <br/> 3. The user can edit their e-mail <br/> 4. The user can edit their phone number <br/> 5. User saves edits |
-| _**Alternative Flow**_ | 2. If the user does not want to make any changes <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User selects the 'Close' button to return to the home activity |
-| _**Exception Flow**_ |  3. User does not enter an e-mail that ends with @__.com <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and prompts user to enter an email with the correct format <br/> 4. User does not enter correct phone number format <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System throws exception and prompts user to enter a phone number with the correct format <br/> 5. User presses back without saving edits <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1 System prompts user to confirm exit with unsaved data |
-| _**Post-Condition**_ | On success, the edit has been made and has been updated on the user’s profile. |
-| _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
-| _**Constraints**_ | N/A |
-| _**Includes**_ | N/A |
-| _**Extends**_ | Login |
-| _**Related Artifacts**_ | ViewProfile |
-| _**Notes**_ | N/A |
-
-</details>
-
-## 1.4 Patient Viewing their Profile
+## 1.3 Patient Viewing their Profile
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -94,7 +70,7 @@
 
 </details>
 
-## 1.5 Care Provider Viewing their Profile
+## 1.4 Care Provider Viewing their Profile
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -118,8 +94,31 @@
 
 </details>
 
+## 1.5 Editing Contact information
 
-## 1.5 Viewing QR Code
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | EditContactInfo |
+| --- | --- |
+| _**Brief Description**_ | The user wants to edit their contact information |
+| _**Trigger**_ | User presses the 'Profile' button |
+| _**Actor**_ | Patient, Care Provider |
+| _**Pre-Condition**_ | The user knows their new contact information |
+| _**Basic Flow**_ | 1. The system takes the user to a different page displaying the current contact information <br/> 2. The user selects the 'Edit Info' button <br/> 3. The user can edit their e-mail <br/> 4. The user can edit their phone number <br/> 5. User saves edits |
+| _**Alternative Flow**_ | 2. If the user does not want to make any changes <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User selects the 'Close' button to return to the home activity |
+| _**Exception Flow**_ |  3. User does not enter an e-mail that ends with @__.com <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and prompts user to enter an email with the correct format <br/> 4. User does not enter correct phone number format <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System throws exception and prompts user to enter a phone number with the correct format <br/> 5. User presses back without saving edits <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1 System prompts user to confirm exit with unsaved data |
+| _**Post-Condition**_ | On success, the edit has been made and has been updated on the user’s profile. |
+| _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
+| _**Constraints**_ | N/A |
+| _**Includes**_ | N/A |
+| _**Extends**_ | Login |
+| _**Related Artifacts**_ | ViewProfile |
+| _**Notes**_ | N/A |
+
+</details>
+
+## 1.6 Viewing QR Code
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -135,7 +134,7 @@
 | _**Exception Flow**_ | 1B. If there was an error generating the QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1B.1 System displays message saying "Error in generating QR code. Go back and try again."
 | _**Post-Condition**_ | On success, the user can see their unique QR code. |
 | _**Qualities**_ | N/A |
-| _**Contraints**_ | N/A |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | AddPatient |
