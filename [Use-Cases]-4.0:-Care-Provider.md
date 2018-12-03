@@ -11,10 +11,10 @@
 | _**Pre-Condition**_ | Care provider knows the UserID or has the QR code to scan of the patient they want to add |
 | _**Basic Flow**_ | 1. The system prompts the user if they want to add a patient <br/> 2. The system takes the user to a different page with input blanks <br/> 3. The user enters UserID of the patient <br/> 4. The user saves the new patient |
 | _**Alternative Flow**_ | 2A. User selects 'Scan QR Code' <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User scans QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.2 System automatically saves the new patient 2B. <br/> 2B. User does not want to add a new patient <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 User selects cancel button to return to the home page |
-| _**Exception Flow**_ | 3. User enters a non-existent UserID or scans an invalid QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception go to 3. |
+| _**Exception Flow**_ | 3. User enters a non-existent UserID or scans an invalid QR code <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and goes to 3. |
 | _**Post-Condition**_ | On success, the patient has been added and has been updated on the care provider’s patient list |
 | _**Qualities**_ | N/A |
-| _**Contraints**_ | N/A |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | ViewPatients |
@@ -33,9 +33,9 @@
 | _**Trigger**_ | Care provider presses ‘View Patients’ button |
 | _**Actor**_ | Care Provider |
 | _**Pre-Condition**_ | Care provider wants to see a list of patients they are assigned to |
-| _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their patients <br/> 2. The system takes user to a different page that presents the list of their patients |
-| _**Alternative Flow**_ |  2A. If the user has not added any patients <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays message saying ‘Empty Patient List’ |
-| _**Exception Flow**_ | 2B. System is unable to load list of patients due to lost connection <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying 'Unable to load patients. Please make sure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity <br/> 2C. System is unable to load patients due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.1 System displays message saying "Unable to load patients due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.3 Go back to 2 |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to view a list of their patients <br/> 2. The system takes user to a different page that presents the list of their patients and the number of patients |
+| _**Alternative Flow**_ |  2A. If the user has not added any patients <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays no patients and number of patients is 0 |
+| _**Exception Flow**_ | 2B. System is unable to load list of patients due to lost database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying 'Unable to load patients. Please try again later." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity <br/> |
 | _**Post-Condition**_ | On success, the list of their patients is displayed |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
@@ -59,7 +59,7 @@
 | _**Pre-Condition**_ | Care provider has assigned patients  |
 | _**Basic Flow**_ | 1. System prompts user if they want to see patient problems <br/> 2. System takes user to different activity where the problems of their assigned patients are displayed |
 | _**Alternative Flow**_ |  2A. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays message saying ‘Empty List’ |
-| _**Exception Flow**_ | 2B. System is unable to load list of problems due to lost connection <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying 'Unable to load patient's problems. Please make sure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity <br/> 2C. System is unable to load patient's problem due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.1 System displays message saying "Unable to load patient's problem due to corruption found. Deleting source of corruption." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.3 Go back to 2 |
+| _**Exception Flow**_ | 2B.  System is unable to load list of patients due to lost database error/corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying 'Unable to load patients. Please try again later." |
 | _**Post-Condition**_ | On success, user can see the problems of the patients they are assigned to |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
