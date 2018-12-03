@@ -48,32 +48,59 @@
 <br/>
 </details>
 
-##  3.3 AddBodyLocationToRecord
+##  3.3 AddFrontBodyLocationToRecord
+# WOW Factor: Paper Doll Cut-Out of Front Body
 <details>
 <summary>Click here to expand.</summary>
 
-| _Use Case_ | AddBodyLocationToRecord|
+| _Use Case_ | AddFrontBodyLocationToRecord|
 | --- | --- |
-| _**Brief Description**_ | Patient adds a body location to a record |
-| _**Trigger**_ | Patient chooses the "Add body location" option.|
+| _**Brief Description**_ | Patient adds a front body location to a record |
+| _**Trigger**_ | Patient chooses the "View Front Body Parts" option. |
 | _**Actor**_ | Patient |
-| _**Pre-Condition**_ | Patient knows which photos they want to take |
-| _**Basic Flow**_ | 1. System opens camera view <br/>2. User takes photo  <br/>3. System saves photo <br/> 4. System prompts user to label the photo as front or back <br/> 5. User selects either front or back. <br/> 6. System prompts user to choose a point on the photo as the body location. <br/> 7. User chooses body location on the photo <br/> 8. System saves the body location <br/> 9. System returns to add record page. |
-| _**Alternative Flow**_ | 4. User want to take more than one photo <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 Proceed through remaining steps in basic flow <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.2 User selects 'Add Body Location' again. |
-| _**Exception Flow**_ | 4A. User takes more than 2 body location photos. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.1 System throws exception and warns user of body location photo limit. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4A.2 System disregards additional photos. <br/><br/>  4B User's photos are bigger than 65536 bytes each. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4B.1 Photos compressed by system until requirement met. <br/> 5. User wants to retake photo <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1 Go to 2. |
-| _**Post-Condition**_ | On success, body-location is added to the record. |
-| _**Qualities**_ | Camera should be able to take and process an image in less than one second. |
+| _**Pre-Condition**_ | Patient knows which front body location to select |
+| _**Basic Flow**_ | 1. System opens paper doll cut-out of the front body <br/> 2. User selects the front body part(s)  <br/> 3. System surrounds the selected front body location with a box <br/> 4. User selects save <br/> |
+| _**Alternative Flow**_ | 1. If user want to select a back body location <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 User selects the 'Back View' at the top right corner of the paper doll cut-out view <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.2 User is taken to the AddBackBodyLocationToRecord to step 2. |
+| _**Exception Flow**_ | 3. If the user wants to redo selection <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 User selects the front body location again to unselect <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.2 Go to 2. <br/> |
+| _**Post-Condition**_ | On success, the front body-location is added to the record. |
+| _**Qualities**_ | System surrounds the selected front body location(s) with a box. |
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | PatientAddRecord|
-| _**Related Artifacts**_ | N/A |
+| _**Related Artifacts**_ | AddBackBodyLocationToRecord |
 | _**Notes**_ | N/A |
 
 
 <br/>
 </details>
 
-##  3.4 AddGeoLocationToRecord
+##  3.4 AddBackBodyLocationToRecord
+# WOW Factor: Paper Doll Cut-Out of Back Body
+<details>
+<summary>Click here to expand.</summary>
+
+| _Use Case_ | AddBackBodyLocationToRecord|
+| --- | --- |
+| _**Brief Description**_ | Patient adds a back body location to a record |
+| _**Trigger**_ | Patient chooses the "View Back Body Parts" button.|
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | Patient knows which back body location to select |
+| _**Basic Flow**_ | 1. System opens paper doll cut-out of the back body <br/> 2. User selects the back body part(s)  <br/> 3. System surrounds the selected back body location with a box <br/> 4. User selects save <br/> |
+| _**Alternative Flow**_ | 1. If user want to select a front body location <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 User selects the 'Front View' at the top right corner of the paper doll cut-out view <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.2 User is taken to the AddFrontBodyLocationToRecord to step 2.|
+| _**Exception Flow**_ |  3. If the user wants to redo selection <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 User selects the back body location again to unselect <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.2 Go to 2. |
+| _**Post-Condition**_ | On success, the back body-location is added to the record. |
+| _**Qualities**_ | System surrounds the selected back body location(s) with a box. |
+| _**Contraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | PatientAddRecord|
+| _**Related Artifacts**_ | AddFrontBodyLocationToRecord |
+| _**Notes**_ | N/A |
+
+
+<br/>
+</details>
+
+##  3.5 AddGeoLocationToRecord
 <details>
 <summary>Click here to expand.</summary>
 
