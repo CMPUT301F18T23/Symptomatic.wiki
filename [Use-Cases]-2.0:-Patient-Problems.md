@@ -47,7 +47,32 @@
 
 </details>
 
-## 2.3 EditProblem
+## 2.3 ViewFullProblem
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | ViewFullProblem |
+| --- | --- |
+| _**Brief Description**_ | Patient views all the details of the selected problem |
+| _**Trigger**_ | The patient chooses the ‘View Full Problem’ option |
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | Patient wants to view their full past problems |
+| _**Basic Flow**_ | 1. The system displays the full problem with all its components and details |
+| _**Alternative Flow**_ | 2A. If no problems have been recorded yet <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 System displays message saying ‘Empty List’ |
+| _**Exception Flow**_ | 2B. System cannot load the list of their problems due to lost connection <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying "Unable to load problem's list due to lost connection. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity<br/> 2C. System is unable to load problem list due to corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.1 System displays message saying "Unable to load problem's list due to corruption found." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.2 System deletes source of corruption <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2C.3 Go back to 2 |
+| _**Post-Condition**_ | On success, the patient can view the list of their problems and its associated information including their title, date, and a number of records. |
+| _**Qualities**_ | The list should be scrollable, ordered and neat |
+| _**Contraints**_ | Each problem listed needs a title, start date and number of records |
+| _**Includes**_ | Login |
+| _**Extends**_ | N/A |
+| _**Related Artifacts**_ | DeleteProblem, EditProblem, PatientAddRecord |
+| _**Notes**_ | N/A |
+
+
+</details>
+
+## 2.4 EditProblem
 
 <details>
 <summary>Click here to expand. </summary> 
@@ -72,7 +97,7 @@
 
 </details>
 
-## 2.4 DeleteProblem
+## 2.5 DeleteProblem
 
 <details>
 <summary>Click here to expand. </summary> 
