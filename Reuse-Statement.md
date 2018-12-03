@@ -73,4 +73,63 @@ Note: The code above was used to compress the record images to 65536 bytes.
 How to generate a QR code using 'Zxing':
 https://medium.com/@aanandshekharroy/generate-barcode-in-android-app-using-zxing-64c076a5d83a, Retrieved Nov 23, 2018.
 
+Maps SDK for Android.
+https://developers.google.com/maps/documentation/android-sdk/start, Retrieved Nov 30, 2018.
+
+Note: The web page above was referenced in creating a map activity. The code in this webpage is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0).
+
+Get the last known location.
+https://developer.android.com/training/location/retrieve-current, Retrieved Nov 30, 2018.
+
+Note: The web page above was referenced in getting a users last known location. The code in this webpage is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0). 
+
+Place Autocomplete
+https://developers.google.com/places/android-sdk/autocomplete 
+
+Note: The web page above was referenced in getting google maps locations. The code in this webpage is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0). 
+
+Place AutoComplete Adapter
+https://github.com/googlesamples/android-play-places/blob/master/PlaceCompleteAdapter/Application/src/main/java/com/example/google/playservices/placecomplete/PlaceAutocompleteAdapter.java, Retrieved Nov 30, 2018.
+
+Note: The web page above was referenced in getting google maps locations. The code was found through the android developers website. The code in this webpage is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0). 
+
+display name,Convert String to LatLng
+https://stackoverflow.com/questions/27261670/convert-string-to-latlng, December 3, 2014. Retrieved Nov 30, 2018.
+
+Note: The above code was used to convert a LatLng object to a String. 
+
+Location Data
+https://developers.google.com/maps/documentation/android-sdk/location, Retrieved Nov 30, 2018.
+
+Note: The above page was referenced in requesting user location permissions. The code in this webpage is made available under the [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0). 
+
+CodingWithMitch, Mapping Permissions and OnMapReady Callback - [Android Google Maps Course]
+https://www.youtube.com/watch?v=Vt6H9TOmsuo&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt&index=4, Oct 5, 2017. Retrieved Nov 24, 2018.
+
+CodingWithMitch, Get Device Location - [Android Google Maps Course]
+https://www.youtube.com/watch?v=fPFr0So1LmI&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt&index=5, Oct 6, 2017. Retrieved Nov 24, 2018.
+
+CodingWithMitch, Search a Location and Geolocate - [Android Google Maps Course]
+https://www.youtube.com/watch?v=MWowf5SkiOE&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt&index=6, Oct 9, 2017. Retrieved Nov 24, 2018.
+
+CodingWithMitch, Add Marker to Google Map - [Android Google Maps Course]
+https://www.youtube.com/watch?v=s_6xxTjoLGY&index=7&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt, Oct 10, 2017. Retrieved Nov 24, 2018.
+
+CodingWithMitch, Location Autosuggestions TextView - [Android Google Maps Course]
+https://www.youtube.com/watch?v=6Trdd9EnmqY&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt&index=8, Oct 11, 2017. Retrieved Nov 24, 2018.
+
+CodingWithMitch, Retrieving the Google Place Object - [Android Google Maps Course]
+https://www.youtube.com/watch?v=VOl3gkHJf1Q&index=9&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt, Oct 12, 2017. Retrieved Nov 24, 2018.
+
+Note: The above video series by CodingWithMitch as used in map/geolocation implementation. 
+
+
+
+
+
+
+
+
+
+
 
