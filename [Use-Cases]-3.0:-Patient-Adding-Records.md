@@ -121,6 +121,8 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 | _**Related Artifacts**_ | N/A |
 | _**Notes**_ | N/A |
 
+</details>
+
 ## 3.6 EditOrDeleteRecord
 
 <details>
