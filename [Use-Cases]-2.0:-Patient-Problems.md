@@ -64,7 +64,7 @@
 | _**Post-Condition**_ | On success, the edit has been made and is updated in the problem’s list once connectivity is regained |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
-| _**Includes**_ | SaveData, SyncData, Login |
+| _**Includes**_ | N/A |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | ViewProblemList |
 | _**Notes**_ | N/A |
@@ -88,7 +88,7 @@
 | _**Post-Condition**_ | On success, the delete has been made and has been updated in the problem’s list.  |
 | _**Qualities**_ | Changes should be updated immediately |
 | _**Contraints**_ | N/A |
-| _**Includes**_ | SaveData, SyncData, Login |
+| _**Includes**_ | N/A |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | ViewProblemList |
 | _**Notes**_ | N/A |
