@@ -5,6 +5,7 @@
 
 | _Use Case_ | Login |
 | --- | --- |
+| _**User Story**_ |
 | _**Brief Description**_ | User can login with their unique UserID or QR code to their account |
 | _**Trigger**_ | On application launch |
 | _**Actor**_ | Patient, Care Provider |
