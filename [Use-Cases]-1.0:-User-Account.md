@@ -14,7 +14,7 @@
 | _**Exception Flow**_ | 3. User enters invalid UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System displays message saying “You entered a non-existing UserID” <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.2 Go to step 2 |
 | _**Post-Condition**_ | On success, user logins to their account |
 | _**Qualities**_ | N/A |
-| _**Contraints**_ | N/A |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | N/A |
 | _**Extends**_ | N/A |
 | _**Related Artifacts**_ | CreateAccount, ViewQRCode |
@@ -33,16 +33,16 @@
 | _**Trigger**_ | User presses ‘Create Account’ button on application launch |
 | _**Actor**_ | Patient, Care Provider |
 | _**Pre-Condition**_ | The user knows their contact information including their e-mail and phone number |
-| _**Basic Flow**_ | 1. The system prompts the user if they want to create an account <br/> 2. The system takes the user to a different page with input blanks <br/> 3. User enters unique UserID <br/> 4. User enters e-mail <br/> 5. The user enters phone number <br/> 6. User selects whether they are a patient or a care provider with the default selection being a patient <br/> 7. User submits |
+| _**Basic Flow**_ | 1. The system prompts the user if they want to create an account <br/> 2. The system takes the user to a different page with input blanks <br/> 3. User enters unique UserID <br/> 4. User enters e-mail <br/> 5. The user enters phone number <br/> 6. User selects whether they are a patient or a care provider with the default selection being a patient <br/> 7. User submits by pressing the 'Create Account' button |
 | _**Alternative Flow**_ | N/A |
 | _**Exception Flow**_ | 3A) If the user enters existing UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1A) System displays message saying “UserID already exists. Try again.” <br/> 3B) UserID exceeds 8 characters <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1B) System throws exception and prompts user to enter another UserID with less than 8 characters <br/> 4) User does not enter valid e-mail format that ends with @__.com <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1) System throws exception and prompts user to enter an email with the correct format <br/> 5) User doesn’t enter correct phone number format <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1) System throws exception and prompts user to enter a phone number with the correct format |
-| _**Post-Condition**_ |On success, the account has been made with their unique UserID and contact information viewable from their profile. |
-| _**Qualities**_ | System should assist user with proper data entry, such as only allowing numbers for phone number input |
-| _**Contraints**_ | N/A |
+| _**Post-Condition**_ |On success, the account has been made with their unique UserID and contact information is viewable from their profile. |
+| _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | N/A |
 | _**Extends**_ | Login |
-| _**Related Artifacts**_ | N/A |
-| _**Notes**_ | (Optional) Check if email and/or phone number exists |
+| _**Related Artifacts**_ | EditContactInfo |
+| _**Notes**_ | N/A |
 
 </details>
 
@@ -51,59 +51,78 @@
 <details>
 <summary>Click here to expand. </summary> 
 
-
-
 | _Use Case_ | EditContactInfo |
 | --- | --- |
 | _**Brief Description**_ | The user wants to edit their contact information |
-| _**Trigger**_ | User presses the menu on the top right corner and presses the ‘Edit Account’ option|
+| _**Trigger**_ | User presses the 'Profile' button |
 | _**Actor**_ | Patient, Care Provider |
 | _**Pre-Condition**_ | The user knows their new contact information |
 | _**Basic Flow**_ | 1. The system takes the user to a different page displaying the current contact information <br/> 2. The user selects the 'Edit Info' button <br/> 3. The user can edit their e-mail <br/> 4. The user can edit their phone number <br/> 5. User saves edits |
 | _**Alternative Flow**_ | 2. If the user does not want to make any changes <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User selects the 'Close' button to return to the home activity |
-| _**Exception Flow**_ |  3. User does not enter an e-mail that ends with @__.com <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and prompts user to enter an email with the correct format <br/> 4. User does not enter correct phone number format <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System throws exception and prompts user to enter a phone number with the correct format <br/> 5. User presses back without saving edits <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1 System confirms exit with unsaved data |
+| _**Exception Flow**_ |  3. User does not enter an e-mail that ends with @__.com <br/> &nbsp;&nbsp;&nbsp;&nbsp; 3.1 System throws exception and prompts user to enter an email with the correct format <br/> 4. User does not enter correct phone number format <br/> &nbsp;&nbsp;&nbsp;&nbsp; 4.1 System throws exception and prompts user to enter a phone number with the correct format <br/> 5. User presses back without saving edits <br/> &nbsp;&nbsp;&nbsp;&nbsp; 5.1 System prompts user to confirm exit with unsaved data |
 | _**Post-Condition**_ | On success, the edit has been made and has been updated on the user’s profile. |
-| _**Qualities**_ | Should assist user with proper data entry, such as only allowing numbers for phone number input |
-| _**Contraints**_ | N/A |
+| _**Qualities**_ | System should assist user with proper, valid data entry. For example, checking inputted e-mails for correct format |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | N/A |
 | _**Extends**_ | Login |
 | _**Related Artifacts**_ | ViewProfile |
-| _**Notes**_ | (Optional) Check if email and/or phone number exists |
+| _**Notes**_ | N/A |
 
 </details>
 
-## 1.4 Viewing a Profile
+## 1.4 Patient Viewing their Profile
 
 <details>
 <summary>Click here to expand. </summary> 
 
-
-
-| _Use Case_ | ViewProfile |
+| _Use Case_ | PatientViewProfile |
 | --- | --- |
-| _**Brief Description**_ | The user can select a UserID and view that account’s profile with their corresponding contact information. |
-| _**Trigger**_ | User selects UserID |
-| _**Actor**_ | Patient, Care Provider |
-| _**Pre-Condition**_ | The user knows the UserID  |
-| _**Basic Flow**_ |1. The system prompts the user to select a UserID <br/> 2. The system takes user to a different page that presents the profile of the selected UserID |
-| _**Alternative Flow**_ | 2A. If the user selected the wrong UserID <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User exits from the profile and is taken to the previous activity |
-| _**Exception Flow**_ | 2B. System is unable to load photos due to lost connection<br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.1 System displays message saying "Unable to load profile. Please ensure you have an active Internet connection and try again." <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2B.2 System returns to previous activity <br/> 
-| _**Post-Condition**_ | On success, the user can see the corresponding contact information that belongs to that UserID |
+| _**Brief Description**_ | The user can view their profile with their contact information |
+| _**Trigger**_ | The user selects the 'Profile' button |
+| _**Actor**_ | Patient |
+| _**Pre-Condition**_ | N/A |
+| _**Basic Flow**_ |1. The system prompts the user to view their profile <br/> 2. The system takes user to a different page that presents their profile with their contact information |
+| _**Alternative Flow**_ | 2A. If the user wants to exit their profile <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User selects the 'Close' button and returns to the home page |
+| _**Exception Flow**_ | N/A | 
+| _**Post-Condition**_ | On success, the user can view their corresponding contact information |
 | _**Qualities**_ | N/A |
-| _**Contraints**_ | N/A |
+| _**Constraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
+| _**Related Artifacts**_ | EditContactInfo, AddPatient |
+| _**Notes**_ | N/A |
+
+</details>
+
+## 1.5 Care Provider Viewing their Profile
+
+<details>
+<summary>Click here to expand. </summary> 
+
+| _Use Case_ | CareProviderViewProfile |
+| --- | --- |
+| _**Brief Description**_ | The user can view their patient profiles with their contact information |
+| _**Trigger**_ | The user selects the 'Contact Info' button |
+| _**Actor**_ | Care Provider, Patient|
+| _**Pre-Condition**_ | N/A |
+| _**Basic Flow**_ |1. The system prompts the user to view their patient's profile <br/> 2. The user system takes user to a different page that presents their profile with their contact information |
+| _**Alternative Flow**_ | 2A. If the user wants to exit their profile <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2A.1 User selects the 'Go Back' button and returns to the View Patients page |
+| _**Exception Flow**_ | N/A | 
+| _**Post-Condition**_ | On success, the user can view their patient's corresponding contact information |
+| _**Qualities**_ | N/A |
+| _**Constraints**_ | N/A |
+| _**Includes**_ | Login |
+| _**Extends**_ | AddPatient, ViewPatients |
 | _**Related Artifacts**_ | EditContactInfo |
 | _**Notes**_ | N/A |
 
 </details>
 
+
 ## 1.5 Viewing QR Code
 
 <details>
 <summary>Click here to expand. </summary> 
-
-
 
 | _Use Case_ | ViewQRCode|
 | --- | --- |
@@ -119,7 +138,7 @@
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | N/A |
-| _**Related Artifacts**_ | N/A |
+| _**Related Artifacts**_ | AddPatient |
 | _**Notes**_ | N/A |
 
 </details>
