@@ -49,7 +49,7 @@
 </details>
 
 ##  3.3 AddFrontBodyLocationToRecord
-## WOW Factor: Paper Doll Cut-Out of Front Body
+### WOW Factor: Paper Doll Cut-Out of Front Body
 <details>
 <summary>Click here to expand.</summary>
 
@@ -75,7 +75,7 @@
 </details>
 
 ##  3.4 AddBackBodyLocationToRecord
-## WOW Factor: Paper Doll Cut-Out of Back Body
+### WOW Factor: Paper Doll Cut-Out of Back Body
 <details>
 <summary>Click here to expand.</summary>
 
