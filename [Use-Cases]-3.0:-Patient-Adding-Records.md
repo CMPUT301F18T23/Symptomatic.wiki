@@ -14,7 +14,7 @@
 | _**Post-Condition**_ | On success, the record has been added to the selected problem and updated in the problem’s list. |
 | _**Qualities**_ | Syncing data will run without long delays, four seconds or less, for the user. |
 | _**Contraints**_ | N/A |
-| _**Includes**_ | Login, SyncData, SaveData |
+| _**Includes**_ | Login |
 | _**Extends**_ | AddPhotoToRecord, AddBodyLocationToRecord|
 | _**Related Artifacts**_ | ViewProblemList|
 | _**Notes**_ | (Optional) Character limits for title and comments. |
