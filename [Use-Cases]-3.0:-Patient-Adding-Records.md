@@ -107,18 +107,18 @@ _WOW Factor: Paper Doll Cut-Out of Back Body_
 | _Use Case_ | AddGeoLocationToRecord|
 | --- | --- |
 | _**Brief Description**_ | Patient adds a geo location to a record |
-| _**Trigger**_ | Patient chooses the "Add geolocation" option.|
+| _**Trigger**_ | Patient chooses the "Show Map" option.|
 | _**Actor**_ | Patient |
 | _**Pre-Condition**_ | Patient knows which location they want to add |
 | _**Basic Flow**_ | 1. System opens map view <br/> 2. User searches a location <br/> 3. User pins location  <br/> 4. User selects save and the system saves location <br/> 4. System returns to record page. |
-| _**Alternative Flow**_ | 1. User cancels selection. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 System returns to record view. |
+| _**Alternative Flow**_ | 1. If the user wants to exit. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.1 User can press the back arrow underneath the search bar to the left <br/> &nbsp;&nbsp;&nbsp;&nbsp; 1.2 System returns to add record view. <br/> 2. If user cannot find location <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1 User can try again and go to 2 <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.2 User can exit and go to 1.1 |
 | _**Exception Flow**_ | N/A |
 | _**Post-Condition**_ | On success, entered geolocation is added to the record. |
 | _**Qualities**_ | N/A |
 | _**Contraints**_ | N/A |
 | _**Includes**_ | Login |
 | _**Extends**_ | PatientAddRecord|
-| _**Related Artifacts**_ | N/A |
+| _**Related Artifacts**_ | ViewMap |
 | _**Notes**_ | N/A |
 
 </details>
