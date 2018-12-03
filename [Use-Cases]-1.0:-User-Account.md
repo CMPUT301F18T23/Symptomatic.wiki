@@ -5,7 +5,7 @@
 
 | _Use Case_ | Login |
 | --- | --- |
-| _**User Story**_ | US 03.04.01 |
+| _**User Story**_ | US 03.04.01, US 03.07.01 |
 | _**Brief Description**_ | User can login with their unique UserID or QR code to their account |
 | _**Trigger**_ | On application launch |
 | _**Actor**_ | Patient, Care Provider |
