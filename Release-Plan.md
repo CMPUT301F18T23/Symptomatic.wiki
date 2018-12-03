@@ -156,8 +156,6 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 09.01.02
 - [X] EditOrDeleteRecord--Nick & Amy & Helen
   - [X] US 08.01.01
-- [X] ViewPhotos--Amy & Helen
-  - [X] 09.02.01
 - [X] AddFrontBodyLocationToRecord--Ryan & Aaron 
   - [X] US 11.01.01
   - [X] US 11.02.01
@@ -187,6 +185,7 @@ Note: The Use cases are listed in terms of priority: High priority use cases at 
   - [X] US 03.02.01
 - [X] SlideShowMode--Amy & Helen
   - [X] US 02.10.01
+  - [X] US 09.02.01
 - [X] Login--Ahzam & Ryan
   - [X] US 03.04.01
   - [X] US 03.05.01
